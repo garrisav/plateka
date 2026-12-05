@@ -22,6 +22,19 @@ describe("order mailto", () => {
     }
   });
 
+  it("keeps the two updated Georgian outlets orderable without changing the switches", () => {
+    expect(SERIES.georgia.cards.map((card) => [card.sku, card.kind])).toEqual([
+      ["GE-01", "Розетка"],
+      ["GE-02", "Розетка"],
+      ["GE-03", "Выключатель"],
+      ["GE-04", "Выключатель"],
+    ]);
+    for (const id of ["GE-01", "GE-02"]) {
+      expect(ORDER_OPTIONS.some(([value]) => value === id)).toBe(true);
+      expect(SERIES.georgia.cards.find((card) => card.sku === id)?.soon).not.toBe(true);
+    }
+  });
+
   it("keeps all four updated Italian designs orderable with their existing identifiers", () => {
     const ids = ["IT-01", "IT-02", "IT-03", "IT-04"];
     expect(SERIES.italy.cards.map((card) => card.sku)).toEqual(ids);

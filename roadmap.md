@@ -69,3 +69,9 @@
 - [x] Reduce oversized products in home page room images while preserving room style, white materials and product structure.
 - [x] Use home-only image variants and approved smaller interiors without modifying series or catalog images.
 - [x] Verify image details and product scale on desktop and mobile, run the routing test and commit assets.
+
+## Georgia catalog product refresh
+
+- [x] Replace the Georgian Vine catalog image with the uploaded original, leaving interiors unchanged.
+- [x] Create a matching Khinkali outlet and replace Weave in the sales catalog and order choices.
+- [x] Update Georgian, English and Hebrew product names and verify catalog images, languages and tests.

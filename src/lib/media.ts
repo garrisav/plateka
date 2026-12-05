@@ -31,13 +31,15 @@ import chinaMeanderV2Room from "@/assets/china-meander-v2-interior.jpg";
 import japanBamboo from "@/assets/japan-bamboo-product.jpg";
 import georgiaVine from "@/assets/georgia-vine-interior.jpg";
 import georgiaSun from "@/assets/georgia-sun-interior.jpg";
-import georgiaVineProduct from "@/assets/georgia-vine-product.jpg";
+import georgiaVineV2 from "@/assets/georgia-vine-v2-original.jpeg.asset.json";
+import georgiaKhinkaliV2 from "@/assets/georgia-khinkali-v2-product.png.asset.json";
 import georgiaBraidProduct from "@/assets/georgia-braid-product.jpg";
 
 const images: Record<string, string> = {
   "georgia-vine-interior.jpg": georgiaVine,
   "georgia-sun-interior.jpg": georgiaSun,
-  "ge-loza.jpg": georgiaVineProduct,
+  "ge-loza.jpg": georgiaVineV2.url,
+  "ge-khinkali-v2": georgiaKhinkaliV2.url,
   "ge-pletenka.jpg": georgiaBraidProduct,
   "italy-buffet-interior.jpg": italyBuffet,
   "italy-entry-interior.jpg": italyEntry,

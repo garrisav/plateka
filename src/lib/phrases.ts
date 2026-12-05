@@ -50,7 +50,8 @@ export const PHRASES: Record<string, P> = {
   "Выключатель «Бамбук» рядом с сёдзи": { en: "Bamboo switch next to shoji screens", he: "מתג במבוק ליד מחיצות שוג'י" },
   // Product names
   "Лоза": { en: "Vine", he: "גפן" }, "Виноградная лоза": { en: "Grapevine", he: "גפן" },
-  "Плетёнка": { en: "Weave", he: "קליעה" }, "Аркада": { en: "Arcade", he: "קשתות" }, "Солнце": { en: "Sun", he: "שמש" },
+  "Плетёнка": { en: "Weave", he: "קליעה" }, "Хинкали": { en: "Khinkali", he: "חינקלי" }, "Аркада": { en: "Arcade", he: "קשתות" }, "Солнце": { en: "Sun", he: "שמש" },
+  "Хинкальная, столовая дома": { en: "Khinkali house, home dining room", he: "מסעדת חינקלי, פינת אוכל בבית" },
   "Аканф": { en: "Acanthus", he: "אקנתוס" }, "Олива": { en: "Olive", he: "זית" }, "Готика": { en: "Gothic", he: "גותי" }, "Лилия": { en: "Lily", he: "שושן" },
   "Облака": { en: "Clouds", he: "עננים" }, "Меандр": { en: "Meander", he: "מאנדר" }, "Пион": { en: "Peony", he: "אדמונית" }, "Бамбук": { en: "Bamboo", he: "במבוק" },
   "В работе": { en: "In progress", he: "בעבודה" }, "Новый дизайн серии": { en: "New series design", he: "עיצוב חדש בסדרה" },

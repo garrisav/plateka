@@ -8,7 +8,7 @@ export const Route = createFileRoute("/georgia")({
     lang: "ka", text: "მობრძანდით!", translation: "Добро пожаловать!",
   }} nativeNames={{
     "GE-01": { lang: "ka", text: "ვაზი", translation: "Виноградная лоза" },
-    "GE-02": { lang: "ka", text: "წნული", translation: "Плетёнка" },
+    "GE-02": { lang: "ka", text: "ხინკალი", translation: "Хинкали" },
     "GE-03": { lang: "ka", text: "თაღედი", translation: "Аркада" },
     "GE-04": { lang: "ka", text: "მზე", translation: "Солнце" },
   }} imageOverrides={{
