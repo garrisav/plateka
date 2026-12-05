@@ -78,6 +78,9 @@
 
 ## Georgian switch ornaments
 
+- [x] Update Georgian room images with current Vine outlet and symmetrical Carving switch at the restrained Chinese room scale; preserve room compositions and other pages.
+- [x] Verify room images on three languages and Russian mobile layout and run tests.
+
 - [x] Replace the rejected shashlik with symmetrical white Georgian carved ornament in the catalog only, translate its name and verify images and unchanged interiors.
 
 - [x] Replace the Arcade catalog switch with the chosen Bread by the Oven relief: Georgian tone oven and shotis puri; the simple four bread version was rejected.

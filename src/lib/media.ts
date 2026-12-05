@@ -31,6 +31,8 @@ import chinaMeanderV2Room from "@/assets/china-meander-v2-interior.jpg";
 import japanBamboo from "@/assets/japan-bamboo-product.jpg";
 import georgiaVine from "@/assets/georgia-vine-interior.jpg";
 import georgiaSun from "@/assets/georgia-sun-interior.jpg";
+import georgiaVineCurrent from "@/assets/georgia-vine-current-interior.png.asset.json";
+import georgiaCarvingCurrent from "@/assets/georgia-carving-current-interior.png.asset.json";
 import georgiaVineV2 from "@/assets/georgia-vine-v2-original.jpeg.asset.json";
 import georgiaKhinkaliV2 from "@/assets/georgia-khinkali-v2-product.png.asset.json";
 import georgiaCarvingSwitch from "@/assets/georgia-symmetric-carving-switch-product.png.asset.json";
@@ -40,6 +42,8 @@ import georgiaBraidProduct from "@/assets/georgia-braid-product.jpg";
 const images: Record<string, string> = {
   "georgia-vine-interior.jpg": georgiaVine,
   "georgia-sun-interior.jpg": georgiaSun,
+  "georgia-vine-current-interior": georgiaVineCurrent.url,
+  "georgia-carving-current-interior": georgiaCarvingCurrent.url,
   "ge-loza.jpg": georgiaVineV2.url,
   "ge-khinkali-v2": georgiaKhinkaliV2.url,
   "ge-carving-switch": georgiaCarvingSwitch.url,
