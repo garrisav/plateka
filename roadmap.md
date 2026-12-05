@@ -78,6 +78,8 @@
 
 ## Georgian switch ornaments
 
+- [x] Replace the rejected shashlik with symmetrical white Georgian carved ornament in the catalog only, translate its name and verify images and unchanged interiors.
+
 - [x] Replace the Arcade catalog switch with the chosen Bread by the Oven relief: Georgian tone oven and shotis puri; the simple four bread version was rejected.
 - [x] Replace the Sun catalog switch with shashlik ornament, preserving interiors.
 - [x] Update native names and translations, verify desktop catalogs in three languages and Russian mobile layout, and run tests.

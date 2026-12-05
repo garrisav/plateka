@@ -52,7 +52,7 @@ export const PHRASES: Record<string, P> = {
   "Лоза": { en: "Vine", he: "גפן" }, "Виноградная лоза": { en: "Grapevine", he: "גפן" },
   "Плетёнка": { en: "Weave", he: "קליעה" }, "Хинкали": { en: "Khinkali", he: "חינקלי" }, "Аркада": { en: "Arcade", he: "קשתות" }, "Солнце": { en: "Sun", he: "שמש" },
   "Хинкальная, столовая дома": { en: "Khinkali house, home dining room", he: "מסעדת חינקלי, פינת אוכל בבית" },
-  "Шашлык": { en: "Shashlik", he: "שישליק" },
+  "Грузинская резьба": { en: "Georgian Carving", he: "גילוף גאורגי" },
   "Хлеб у печи": { en: "Bread by the Oven", he: "לחם ליד התנור" },
   "Аканф": { en: "Acanthus", he: "אקנתוס" }, "Олива": { en: "Olive", he: "זית" }, "Готика": { en: "Gothic", he: "גותי" }, "Лилия": { en: "Lily", he: "שושן" },
   "Облака": { en: "Clouds", he: "עננים" }, "Меандр": { en: "Meander", he: "מאנדר" }, "Пион": { en: "Peony", he: "אדמונית" }, "Бамбук": { en: "Bamboo", he: "במבוק" },
