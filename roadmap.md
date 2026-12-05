@@ -75,3 +75,9 @@
 - [x] Replace the Georgian Vine catalog image with the uploaded original, leaving interiors unchanged.
 - [x] Create a matching Khinkali outlet and replace Weave in the sales catalog and order choices.
 - [x] Update Georgian, English and Hebrew product names and verify catalog images, languages and tests.
+
+## Georgian switch ornaments
+
+- [x] Replace the Arcade catalog switch with the chosen Bread by the Oven relief: Georgian tone oven and shotis puri; the simple four bread version was rejected.
+- [x] Replace the Sun catalog switch with shashlik ornament, preserving interiors.
+- [x] Update native names and translations, verify desktop catalogs in three languages and Russian mobile layout, and run tests.

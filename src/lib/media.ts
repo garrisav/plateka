@@ -33,6 +33,8 @@ import georgiaVine from "@/assets/georgia-vine-interior.jpg";
 import georgiaSun from "@/assets/georgia-sun-interior.jpg";
 import georgiaVineV2 from "@/assets/georgia-vine-v2-original.jpeg.asset.json";
 import georgiaKhinkaliV2 from "@/assets/georgia-khinkali-v2-product.png.asset.json";
+import georgiaShashlikSwitch from "@/assets/georgia-shashlik-switch-product.png.asset.json";
+import georgiaBreadOvenSwitch from "@/assets/georgia-bread-oven-switch-product.png.asset.json";
 import georgiaBraidProduct from "@/assets/georgia-braid-product.jpg";
 
 const images: Record<string, string> = {
@@ -40,6 +42,8 @@ const images: Record<string, string> = {
   "georgia-sun-interior.jpg": georgiaSun,
   "ge-loza.jpg": georgiaVineV2.url,
   "ge-khinkali-v2": georgiaKhinkaliV2.url,
+  "ge-shashlik-switch": georgiaShashlikSwitch.url,
+  "ge-bread-oven-switch": georgiaBreadOvenSwitch.url,
   "ge-pletenka.jpg": georgiaBraidProduct,
   "italy-buffet-interior.jpg": italyBuffet,
   "italy-entry-interior.jpg": italyEntry,

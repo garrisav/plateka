@@ -16,8 +16,8 @@ export const SERIES: Record<Series["theme"], Series> = {
     cards: [
       { sku: "GE-01", name: "Лоза", kind: "Розетка", where: "У стола, рядом с винной полкой", img: "ge-loza.jpg", tag: "Вариант A" },
       { sku: "GE-02", name: "Хинкали", kind: "Розетка", where: "Хинкальная, столовая дома", img: "ge-khinkali-v2", tag: "Вариант B" },
-      { sku: "GE-03", name: "Аркада", kind: "Выключатель", where: "Арочные ниши, вход в зал", img: "ge-arkada.jpg" },
-      { sku: "GE-04", name: "Солнце", kind: "Выключатель", where: "Банкетная комната, прихожая", img: "ge-solntse.jpg" },
+      { sku: "GE-03", name: "Хлеб у печи", kind: "Выключатель", where: "Арочные ниши, вход в зал", img: "ge-bread-oven-switch" },
+      { sku: "GE-04", name: "Шашлык", kind: "Выключатель", where: "Банкетная комната, прихожая", img: "ge-shashlik-switch" },
     ],
     interiors: [
       { img: "ge-int-plug.jpg", x: 78.5, y: 56, sku: "GE-01", name: "Лоза", cap: "Розетка «Лоза» у стола", sub: "Под картиной с застольем" },
@@ -88,7 +88,7 @@ export const OFFICE_CARDS: Card[] = [
 ];
 
 export const ORDER_OPTIONS: [string, string][] = [
-  ["GE-01", "Лоза"], ["GE-02", "Хинкали"], ["GE-03", "Аркада"], ["GE-04", "Солнце"],
+  ["GE-01", "Лоза"], ["GE-02", "Хинкали"], ["GE-03", "Хлеб у печи"], ["GE-04", "Шашлык"],
   ["IT-01", "Аканф"], ["IT-02", "Олива"], ["IT-03", "Готика"], ["IT-04", "Лилия"],
   ["CN-01", "Облака"], ["CN-02", "Меандр"], ["CN-04", "Бамбук"], ["JP-01", "Бамбук"], ["OF", "Под айдентику офиса"],
 ];
