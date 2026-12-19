@@ -1,5 +1,10 @@
 # Plateka visual refresh
 
+## Italy supplied catalog images
+
+- [x] Replace catalog images with the four unmodified supplied originals and matching names in all three languages, preserving interiors.
+- [x] Verify Italy catalog images and unchanged interiors in all three languages, run tests and commit.
+
 - [x] Save text and visual conventions and remove dashes and country restrictions from visible copy.
 - [x] Replace Italian, Chinese and Japanese placeholder interiors with detailed product visualizations.
 - [x] Match product image backgrounds to each series palette.

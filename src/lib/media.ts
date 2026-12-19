@@ -11,10 +11,10 @@ import homeItalyScaled from "@/assets/home-italy-scaled-interior.jpg";
 import homeChinaScaled from "@/assets/home-china-scaled-interior.jpg";
 import homeChinaTeaScaled from "@/assets/home-china-tea-scaled-interior.jpg";
 import homeJapanScaled from "@/assets/home-japan-scaled-interior.jpg";
-import italyAcanthus from "@/assets/italy-acanthus-original.png.asset.json";
-import italyOlive from "@/assets/italy-olive-original.png.asset.json";
-import italyGothic from "@/assets/italy-gothic-original.png.asset.json";
-import italyLily from "@/assets/italy-lily-original.png.asset.json";
+import italyLaurel from "@/assets/italy-laurel-v2-original.jpeg.asset.json";
+import italyOlive from "@/assets/italy-olive-v2-original.jpeg.asset.json";
+import italyWine from "@/assets/italy-wine-v2-original.jpeg.asset.json";
+import italyGarlic from "@/assets/italy-garlic-v2-original.jpeg.asset.json";
 import italyOliveReviewed from "@/assets/italy-olive-reviewed-interior.jpg";
 import italyAcanthusReviewed from "@/assets/italy-acanthus-reviewed-interior.jpg";
 import chinaClouds from "@/assets/china-clouds-original.png.asset.json";
@@ -66,10 +66,10 @@ const images: Record<string, string> = {
   "home-china-scaled-interior.jpg": homeChinaScaled,
   "home-china-tea-scaled-interior.jpg": homeChinaTeaScaled,
   "home-japan-scaled-interior.jpg": homeJapanScaled,
-  "it-akanf.jpg": italyAcanthus.url,
+  "it-akanf.jpg": italyLaurel.url,
   "it-oliva.jpg": italyOlive.url,
-  "it-gotika.jpg": italyGothic.url,
-  "it-liliya.jpg": italyLily.url,
+  "it-gotika.jpg": italyWine.url,
+  "it-liliya.jpg": italyGarlic.url,
   "cn-oblaka.jpg": chinaClouds.url,
   "cn-meandr.jpg": chinaMeander.url,
   "cn-pion.jpg": chinaPeony.url,

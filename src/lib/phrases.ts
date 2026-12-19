@@ -49,6 +49,9 @@ export const PHRASES: Record<string, P> = {
   "Выключатель «Бамбук» у стойки": { en: "Bamboo switch by the counter", he: "מתג במבוק ליד הדלפק" },
   "Выключатель «Бамбук» рядом с сёдзи": { en: "Bamboo switch next to shoji screens", he: "מתג במבוק ליד מחיצות שוג'י" },
   // Product names
+  "Лавр": { en: "Laurel", he: "דפנה" },
+  "Вино": { en: "Wine", he: "יין" },
+  "Чеснок": { en: "Garlic", he: "שום" },
   "Лоза": { en: "Vine", he: "גפן" }, "Виноградная лоза": { en: "Grapevine", he: "גפן" },
   "Плетёнка": { en: "Weave", he: "קליעה" }, "Хинкали": { en: "Khinkali", he: "חינקלי" }, "Аркада": { en: "Arcade", he: "קשתות" }, "Солнце": { en: "Sun", he: "שמש" },
   "Хинкальная, столовая дома": { en: "Khinkali house, home dining room", he: "מסעדת חינקלי, פינת אוכל בבית" },
