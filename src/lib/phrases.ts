@@ -51,6 +51,13 @@ export const PHRASES: Record<string, P> = {
   "Выключатель «Бамбук» у стойки": { en: "Bamboo switch by the counter", he: "מתג במבוק ליד הדלפק" },
   "Выключатель «Бамбук» рядом с сёдзи": { en: "Bamboo switch next to shoji screens", he: "מתג במבוק ליד מחיצות שוג'י" },
   // Product names
+  "Карпы кои": { en: "Koi carp", he: "דגי קוי" },
+  "Гинкго и фонарь": { en: "Ginkgo and lantern", he: "גינקו ופנס" },
+  "Фудзи": { en: "Mount Fuji", he: "הר פוג׳י" },
+  "Выключатель «Карпы кои» на стене цвета индиго у японской стойки": { en: "Koi switch on an indigo wall by a Japanese counter", he: "מתג קוי על קיר אינדיגו ליד דלפק יפני" },
+  "Выключатель «Карпы кои» у стойки": { en: "Koi switch by the counter", he: "מתג קוי ליד הדלפק" },
+  "Розетка «Фудзи» рядом с сёдзи": { en: "Fuji outlet next to shoji screens", he: "שקע פוג׳י ליד מחיצות שוג'י" },
+  "Карпы кои, гинкго с фонарём и гора Фудзи. Белый рельеф для светлого дерева, бумаги сёдзи и неяркого света.": { en: "Koi carp, ginkgo with a lantern and Mount Fuji. White relief for light wood, shoji paper and soft lighting.", he: "דגי קוי, גינקו עם פנס והר פוג׳י. תבליט לבן לעץ בהיר, נייר שוג'י ותאורה רכה." },
   "Лавр": { en: "Laurel", he: "דפנה" },
   "Вино": { en: "Wine", he: "יין" },
   "Чеснок": { en: "Garlic", he: "שום" },

@@ -7,6 +7,11 @@ export const Route = createFileRoute("/japan")({
   component: () => <SeriesPage s={SERIES.japan} minimal hideInteriorCaptions greeting={{
     lang: "ja", text: "いただきます!", translation: "Спасибо за угощение!",
   }} nativeNames={{
-    "JP-01": { lang: "ja-Latn", text: "Take", translation: "Бамбук" },
+    "JP-01": { lang: "ja-Latn", text: "Koi", translation: "Карпы кои" },
+    "JP-02": { lang: "ja-Latn", text: "Ichō to Chōchin", translation: "Гинкго и фонарь" },
+    "JP-03": { lang: "ja-Latn", text: "Fuji", translation: "Фудзи" },
+  }} imageOverrides={{
+    "japan-counter-interior.jpg": "japan-koi-current-room",
+    "japan-shoji-interior.jpg": "japan-fuji-current-room",
   }} />,
 });

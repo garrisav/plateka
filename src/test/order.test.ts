@@ -2,6 +2,17 @@ import { describe, expect, it } from "vitest";
 import { buildOrderMailto, ORDER_OPTIONS, SERIES } from "@/lib/catalog";
 
 describe("order mailto", () => {
+  it("lists the three supplied Japanese designs as two switches and one outlet", () => {
+    expect(SERIES.japan.cards.map((card) => [card.sku, card.kind])).toEqual([
+      ["JP-01", "Выключатель"],
+      ["JP-02", "Выключатель"],
+      ["JP-03", "Розетка"],
+    ]);
+    for (const card of SERIES.japan.cards) {
+      expect(card.soon).not.toBe(true);
+      expect(ORDER_OPTIONS.some(([id]) => id === card.sku)).toBe(true);
+    }
+  });
   it("puts the design SKU in the subject and all fields in the body", () => {
     const url = buildOrderMailto({ design: "GE-01", qty: "2", name: "Ann", phone: "050", msg: "hi" });
     expect(url.startsWith("mailto:")).toBe(true);

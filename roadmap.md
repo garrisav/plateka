@@ -1,5 +1,11 @@
 # Plateka visual refresh
 
+## Japan supplied designs
+
+- [x] Replace Japan catalog with the three original supplied designs and translated names.
+- [x] Refresh Japanese room products with restrained scale and off center placement.
+- [x] Verify three languages and mobile, run tests and commit.
+
 ## Italy interior proportions
 
 - [x] Crop both Italian rooms closer while keeping the accepted product proportions and offset placement.

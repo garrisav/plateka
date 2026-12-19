@@ -31,6 +31,11 @@ import chinaBambooV2 from "@/assets/china-bamboo-v2-original.webp.asset.json";
 import chinaBambooV2Room from "@/assets/china-bamboo-v2-interior.jpg";
 import chinaMeanderV2Room from "@/assets/china-meander-v2-interior.jpg";
 import japanBamboo from "@/assets/japan-bamboo-product.jpg";
+import japanKoiV2 from "@/assets/japan-koi-v2-original.jpeg.asset.json";
+import japanGinkgoV2 from "@/assets/japan-ginkgo-v2-original.jpeg.asset.json";
+import japanFujiV2 from "@/assets/japan-fuji-v2-original.jpeg.asset.json";
+import japanKoiRoom from "@/assets/japan-koi-current-room.jpg.asset.json";
+import japanFujiRoom from "@/assets/japan-fuji-current-room.jpg.asset.json";
 import georgiaVine from "@/assets/georgia-vine-interior.jpg";
 import georgiaSun from "@/assets/georgia-sun-interior.jpg";
 import georgiaVineCurrent from "@/assets/georgia-vine-current-interior.png.asset.json";
@@ -84,6 +89,11 @@ const images: Record<string, string> = {
   "china-bamboo-v2-interior.jpg": chinaBambooV2Room,
   "china-meander-v2-interior.jpg": chinaMeanderV2Room,
   "jp-bambuk.jpg": japanBamboo,
+  "jp-koi-v2": japanKoiV2.url,
+  "jp-ginkgo-v2": japanGinkgoV2.url,
+  "jp-fuji-v2": japanFujiV2.url,
+  "japan-koi-current-room": japanKoiRoom.url,
+  "japan-fuji-current-room": japanFujiRoom.url,
 };
 
 /** Bundled visualizations override legacy media without changing catalog identifiers. */
