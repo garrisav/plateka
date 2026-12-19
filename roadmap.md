@@ -1,5 +1,10 @@
 # Plateka visual refresh
 
+## Italy interior proportions
+
+- [x] Place current Olive and Laurel designs in the existing rooms, smaller and away from the center, preserving product geometry.
+- [x] Check the refreshed Italy images on desktop in three languages and on mobile, run tests and commit.
+
 ## Italy supplied catalog images
 
 - [x] Replace catalog images with the four unmodified supplied originals and matching names in all three languages, preserving interiors.

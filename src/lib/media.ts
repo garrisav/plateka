@@ -17,6 +17,8 @@ import italyWine from "@/assets/italy-wine-v2-original.jpeg.asset.json";
 import italyGarlic from "@/assets/italy-garlic-v2-original.jpeg.asset.json";
 import italyOliveReviewed from "@/assets/italy-olive-reviewed-interior.jpg";
 import italyAcanthusReviewed from "@/assets/italy-acanthus-reviewed-interior.jpg";
+import italyOliveRoomV2 from "@/assets/italy-olive-v2-room.jpg.asset.json";
+import italyLaurelRoomV2 from "@/assets/italy-laurel-v2-room.jpg.asset.json";
 import chinaClouds from "@/assets/china-clouds-original.png.asset.json";
 import chinaMeander from "@/assets/china-meander-original.png.asset.json";
 import chinaPeony from "@/assets/china-peony-original.png.asset.json";
@@ -53,6 +55,8 @@ const images: Record<string, string> = {
   "italy-entry-interior.jpg": italyEntry,
   "italy-olive-reviewed-interior.jpg": italyOliveReviewed,
   "italy-acanthus-reviewed-interior.jpg": italyAcanthusReviewed,
+  "italy-olive-v2-room": italyOliveRoomV2.url,
+  "italy-laurel-v2-room": italyLaurelRoomV2.url,
   "china-tea-interior.jpg": chinaTea,
   "china-entry-interior.jpg": chinaEntry,
   "china-clouds-reviewed-interior.jpg": chinaCloudsReviewed,
