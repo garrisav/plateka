@@ -4,7 +4,7 @@ import { SERIES, pageHead } from "@/lib/catalog";
 
 export const Route = createFileRoute("/italy")({
   head: () => pageHead(SERIES.italy.title, SERIES.italy.lead),
-  component: () => <SeriesPage s={SERIES.italy} minimal hideInteriorCaptions greeting={{
+  component: () => <SeriesPage s={SERIES.italy} minimal hideInteriorCaptions imageZoom greeting={{
     lang: "it", text: "Buon appetito!", translation: "Приятного аппетита!",
   }} nativeNames={{
     "IT-01": { lang: "it", text: "Alloro", translation: "Лавр" },
@@ -12,7 +12,7 @@ export const Route = createFileRoute("/italy")({
     "IT-03": { lang: "it", text: "Vino", translation: "Вино" },
     "IT-04": { lang: "it", text: "Aglio", translation: "Чеснок" },
   }} imageOverrides={{
-    "italy-buffet-interior.jpg": "italy-olive-v2-room",
+    "italy-buffet-interior.jpg": "italy-olive-low-room",
     "italy-entry-interior.jpg": "italy-laurel-v2-room",
   }} />,
 });

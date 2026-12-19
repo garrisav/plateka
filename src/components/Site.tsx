@@ -5,7 +5,6 @@ import { displaySku, type Card } from "@/lib/catalog";
 import { imageSrc } from "@/lib/media";
 import { Button } from "@/components/ui/button";
 import { ProductNativeName, type NativeName } from "./NativeName";
-import { ImageZoom } from "./ImageZoom";
 
 const NAV = [
   ["/", "nav.home", "Главная"], ["/china", "nav.china", "Китай"], ["/georgia", "nav.georgia", "Грузия"],
@@ -56,7 +55,7 @@ export function CatalogNote({ customOrder = false }: { customOrder?: boolean }) 
   );
 }
 
-export function ProductCard({ c, minimal = false, nativeName, imageZoom = false }: { c: Card; minimal?: boolean; nativeName?: NativeName | undefined; imageZoom?: boolean }) {
+export function ProductCard({ c, minimal = false, nativeName }: { c: Card; minimal?: boolean; nativeName?: NativeName | undefined }) {
   const lang = useLang();
   const t = useT();
   const tr = useTr();
@@ -65,7 +64,6 @@ export function ProductCard({ c, minimal = false, nativeName, imageZoom = false 
       <div className="ph">
         {!minimal && c.tag && <span className={`tag${c.soon ? " soon" : ""}`}>{tr(c.tag)}</span>}
         <img src={imageSrc(c.img)} alt={`${tr(c.name)}, ${tr(c.kind).toLowerCase()}, ${tr("белая накладка на квадратной панели")}`} loading="lazy" width={900} height={900} />
-        {imageZoom && <ImageZoom src={imageSrc(c.img)} alt={`${tr(c.name)}, ${tr(c.kind).toLowerCase()}`} />}
       </div>
       <div className="body">
         <span className="sku">{displaySku(c.sku)}{!minimal && <> · <span>{tr(c.kind)}</span></>}</span>

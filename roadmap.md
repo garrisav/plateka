@@ -1,5 +1,12 @@
 # Plateka visual refresh
 
+## Shared interior placement and direct zoom
+
+- [x] Show zoom only on lower interior images across Japan, Italy, Georgia and China, opening enlarged and centered on the product.
+- [x] Apply low outlet placement and contextual crops to Italy, Georgia and China, with switches first where available.
+- [x] Verify centered zoom on desktop and mobile in all languages and commit.
+- [x] Confirm China top image exception because supplied designs are outlets only.
+
 ## Japan image zoom
 
 - [x] Add magnifying glass controls to Japan images with a larger view and accessible close control.

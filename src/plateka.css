@@ -195,4 +195,5 @@ footer p{max-width:60ch}
 .image-zoom-toolbar button{display:grid;place-items:center;width:44px;height:44px;flex-shrink:0;border:1px solid #D5CFC4;border-radius:50%;cursor:pointer;background:#F3EEE5}
 .image-zoom-view{flex:1;min-height:0;overflow:auto;text-align:center;padding:12px;direction:ltr}
 .image-zoom-view img{display:block;margin:auto;width:auto;height:100%;max-width:100%;object-fit:contain}
-.image-zoom-view.enlarged img{width:1120px;min-width:1120px;height:auto;max-width:none}
+.image-zoom-view.enlarged{padding:0}
+.image-zoom-view.enlarged img{width:1800px;min-width:1800px;height:auto;max-width:none}

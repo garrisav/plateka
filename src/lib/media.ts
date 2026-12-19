@@ -19,6 +19,10 @@ import italyOliveReviewed from "@/assets/italy-olive-reviewed-interior.jpg";
 import italyAcanthusReviewed from "@/assets/italy-acanthus-reviewed-interior.jpg";
 import italyOliveRoomV2 from "@/assets/italy-olive-closer-room.jpg.asset.json";
 import italyLaurelRoomV2 from "@/assets/italy-laurel-closer-room.jpg.asset.json";
+import italyOliveLow from "@/assets/italy-olive-low-room.jpg.asset.json";
+import georgiaVineLow from "@/assets/georgia-vine-low-room.jpg.asset.json";
+import chinaBambooLow from "@/assets/china-bamboo-low-room.jpg.asset.json";
+import chinaMeanderLow from "@/assets/china-meander-low-room.jpg.asset.json";
 import chinaClouds from "@/assets/china-clouds-original.png.asset.json";
 import chinaMeander from "@/assets/china-meander-original.png.asset.json";
 import chinaPeony from "@/assets/china-peony-original.png.asset.json";
@@ -51,6 +55,10 @@ import georgiaBreadOvenSwitch from "@/assets/georgia-bread-oven-switch-product.p
 import georgiaBraidProduct from "@/assets/georgia-braid-product.jpg";
 
 const images: Record<string, string> = {
+  "italy-olive-low-room": italyOliveLow.url,
+  "georgia-vine-low-room": georgiaVineLow.url,
+  "china-bamboo-low-room": chinaBambooLow.url,
+  "china-meander-low-room": chinaMeanderLow.url,
   "georgia-vine-interior.jpg": georgiaVine,
   "georgia-sun-interior.jpg": georgiaSun,
   "georgia-vine-current-interior": georgiaVineCurrent.url,
