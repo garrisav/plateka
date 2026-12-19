@@ -11,7 +11,7 @@ export const Route = createFileRoute("/japan")({
     "JP-02": { lang: "ja-Latn", text: "Ichō to Chōchin", translation: "Гинкго и фонарь" },
     "JP-03": { lang: "ja-Latn", text: "Fuji", translation: "Фудзи" },
   }} imageOverrides={{
-    "japan-counter-interior.jpg": "japan-koi-current-room",
-    "japan-shoji-interior.jpg": "japan-fuji-current-room",
+    "japan-counter-interior.jpg": "japan-koi-smaller-closer-room",
+    "japan-shoji-interior.jpg": "japan-fuji-smaller-closer-room",
   }} />,
 });

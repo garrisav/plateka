@@ -1,5 +1,16 @@
 # Plateka visual refresh
 
+## Japan scale and spacing correction
+
+- [x] Make room products smaller, zoom the room framing closer and increase space from wood.
+- [x] Verify Japan alongside Georgia and commit.
+
+## Georgia placement trial
+
+- [x] Show the current Carving switch in the top room image and first interior image.
+- [x] Lower the Vine outlet and crop closer while preserving its geometry and the room.
+- [x] Check Georgia in three languages and on mobile, then commit.
+
 ## Japan supplied designs
 
 - [x] Replace Japan catalog with the three original supplied designs and translated names.

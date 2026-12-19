@@ -41,6 +41,7 @@ export const PHRASES: Record<string, P> = {
   "Выключатель «Бамбук» на стене цвета индиго у японской стойки": { en: "Bamboo switch on an indigo wall by a Japanese counter", he: "מתג במבוק על קיר אינדיגו ליד דלפק יפני" },
   "Розетка «Лоза» у стола": { en: "Vine outlet by the table", he: "שקע גפן ליד השולחן" },
   "Выключатель «Солнце» у прохода": { en: "Sun switch by the passage", he: "מתג שמש ליד המעבר" },
+  "Выключатель «Грузинская резьба» у прохода": { en: "Georgian Carving switch by the passage", he: "מתג גילוף גאורגי ליד המעבר" },
   "Розетка «Олива» у буфета": { en: "Olive outlet by the sideboard", he: "שקע זית ליד המזנון" },
   "Выключатель «Аканф» у входа": { en: "Acanthus switch by the entrance", he: "מתג אקנתוס ליד הכניסה" },
   "Выключатель «Лавр» на розовой стене тратории рядом с натюрмортом": { en: "Laurel switch on a pink trattoria wall next to a still life", he: "מתג דפנה על קיר ורוד בטרטוריה ליד טבע דומם" },

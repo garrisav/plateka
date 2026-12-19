@@ -36,6 +36,9 @@ import japanGinkgoV2 from "@/assets/japan-ginkgo-v2-original.jpeg.asset.json";
 import japanFujiV2 from "@/assets/japan-fuji-v2-original.jpeg.asset.json";
 import japanKoiRoom from "@/assets/japan-koi-current-room.jpg.asset.json";
 import japanFujiRoom from "@/assets/japan-fuji-current-room.jpg.asset.json";
+import japanKoiCloser from "@/assets/japan-koi-smaller-closer-room.jpg.asset.json";
+import japanFujiCloser from "@/assets/japan-fuji-smaller-closer-room.jpg.asset.json";
+import georgiaVineLower from "@/assets/georgia-vine-lower-room.jpg.asset.json";
 import georgiaVine from "@/assets/georgia-vine-interior.jpg";
 import georgiaSun from "@/assets/georgia-sun-interior.jpg";
 import georgiaVineCurrent from "@/assets/georgia-vine-current-interior.png.asset.json";
@@ -51,6 +54,7 @@ const images: Record<string, string> = {
   "georgia-sun-interior.jpg": georgiaSun,
   "georgia-vine-current-interior": georgiaVineCurrent.url,
   "georgia-carving-current-interior": georgiaCarvingCurrent.url,
+  "georgia-vine-lower-room": georgiaVineLower.url,
   "ge-loza.jpg": georgiaVineV2.url,
   "ge-khinkali-v2": georgiaKhinkaliV2.url,
   "ge-carving-switch": georgiaCarvingSwitch.url,
@@ -94,6 +98,8 @@ const images: Record<string, string> = {
   "jp-fuji-v2": japanFujiV2.url,
   "japan-koi-current-room": japanKoiRoom.url,
   "japan-fuji-current-room": japanFujiRoom.url,
+  "japan-koi-smaller-closer-room": japanKoiCloser.url,
+  "japan-fuji-smaller-closer-room": japanFujiCloser.url,
 };
 
 /** Bundled visualizations override legacy media without changing catalog identifiers. */
