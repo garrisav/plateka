@@ -2,6 +2,9 @@
 
 ## Italy interior proportions
 
+- [x] Crop both Italian rooms closer while keeping the accepted product proportions and offset placement.
+- [x] Verify closer views on desktop and mobile and commit.
+
 - [x] Place current Olive and Laurel designs in the existing rooms, smaller and away from the center, preserving product geometry.
 - [x] Check the refreshed Italy images on desktop in three languages and on mobile, run tests and commit.
 
