@@ -1,5 +1,15 @@
 # Plateka visual refresh
 
+## Japan image zoom
+
+- [x] Add magnifying glass controls to Japan images with a larger view and accessible close control.
+- [x] Verify opening and closing on desktop and mobile in all languages.
+
+## Japan marked outlet placement
+
+- [x] Lower the outlet to the marked open wall and crop to the outlined room area, leaving other pages unchanged.
+- [x] Verify Japan in three languages and on mobile, then commit.
+
 ## Japan scale and spacing correction
 
 - [x] Make room products smaller, zoom the room framing closer and increase space from wood.

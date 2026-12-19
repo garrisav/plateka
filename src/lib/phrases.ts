@@ -2,6 +2,10 @@
 // Visible text must not contain hyphens or dashes.
 type P = { en: string; he: string };
 export const PHRASES: Record<string, P> = {
+  "Увеличить изображение": { en: "View larger image", he: "הצגת תמונה מוגדלת" },
+  "Увеличить": { en: "Zoom in", he: "הגדלה" },
+  "Уменьшить": { en: "Zoom out", he: "הקטנה" },
+  "Закрыть": { en: "Close", he: "סגירה" },
   "Пока недоступно": { en: "Not available yet", he: "עדיין לא זמין" },
   // Layout
   "Dress your plate · декор для розеток и выключателей": { en: "Dress your plate · decor for outlets and switches", he: "Dress your plate · עיטור לשקעים ולמתגים" },

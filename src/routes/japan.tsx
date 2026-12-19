@@ -4,7 +4,7 @@ import { SERIES, pageHead } from "@/lib/catalog";
 
 export const Route = createFileRoute("/japan")({
   head: () => pageHead(SERIES.japan.title, SERIES.japan.lead),
-  component: () => <SeriesPage s={SERIES.japan} minimal hideInteriorCaptions greeting={{
+  component: () => <SeriesPage s={SERIES.japan} minimal hideInteriorCaptions imageZoom greeting={{
     lang: "ja", text: "いただきます!", translation: "Спасибо за угощение!",
   }} nativeNames={{
     "JP-01": { lang: "ja-Latn", text: "Koi", translation: "Карпы кои" },
@@ -12,6 +12,6 @@ export const Route = createFileRoute("/japan")({
     "JP-03": { lang: "ja-Latn", text: "Fuji", translation: "Фудзи" },
   }} imageOverrides={{
     "japan-counter-interior.jpg": "japan-koi-smaller-closer-room",
-    "japan-shoji-interior.jpg": "japan-fuji-smaller-closer-room",
+    "japan-shoji-interior.jpg": "japan-fuji-low-marked-room",
   }} />,
 });

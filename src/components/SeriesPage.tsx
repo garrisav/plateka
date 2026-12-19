@@ -4,8 +4,9 @@ import { imageSrc } from "@/lib/media";
 import { useLang, useTr } from "@/lib/i18n";
 import installSteps from "@/assets/installation-steps.png.asset.json";
 import { ProductNativeName, type NativeName } from "./NativeName";
+import { ImageZoom } from "./ImageZoom";
 
-export function SeriesPage({ s, minimal = false, imageOverrides, greeting, nativeNames, hideInteriorCaptions = false }: { s: Series; minimal?: boolean; imageOverrides?: Record<string, string>; greeting?: NativeName; nativeNames?: Record<string, NativeName>; hideInteriorCaptions?: boolean }) {
+export function SeriesPage({ s, minimal = false, imageOverrides, greeting, nativeNames, hideInteriorCaptions = false, imageZoom = false }: { s: Series; minimal?: boolean; imageOverrides?: Record<string, string>; greeting?: NativeName; nativeNames?: Record<string, NativeName>; hideInteriorCaptions?: boolean; imageZoom?: boolean }) {
   const lang = useLang();
   const tr = useTr();
   const title = tr(s.title);
@@ -23,12 +24,13 @@ export function SeriesPage({ s, minimal = false, imageOverrides, greeting, nativ
         </div>
         <figure className={`hero-media${s.hero.square ? " square" : ""}`}>
           <img src={seriesImage(s.hero.img)} alt={tr(s.hero.alt)} width={s.hero.square ? 900 : 1120} height={s.hero.square ? 900 : 1400} />
+          {imageZoom && <ImageZoom src={seriesImage(s.hero.img)} alt={tr(s.hero.alt)} />}
           {greeting && <figcaption className="greeting-translation">* {tr(greeting.translation)}</figcaption>}
         </figure>
       </div>
       <section className="band" id="catalog"><div className="wrap">
         <div className="sec-head"><h2>{nativeNames ? seriesHeading : tr("Дизайны серии")}</h2></div>
-        <div className="grid">{s.cards.map((c) => <ProductCard key={c.sku} c={c} minimal={minimal} nativeName={nativeNames?.[c.sku]} />)}</div>
+        <div className="grid">{s.cards.map((c) => <ProductCard key={c.sku} c={c} minimal={minimal} nativeName={nativeNames?.[c.sku]} imageZoom={imageZoom} />)}</div>
         <CatalogNote />
       </div></section>
       <section><div className="wrap">
@@ -37,6 +39,7 @@ export function SeriesPage({ s, minimal = false, imageOverrides, greeting, nativ
           {s.interiors?.map((i) => (
             <figure className="int" key={i.img}>
               <div className="frame"><img src={seriesImage(i.img)} alt={tr(i.cap)} loading="lazy" width={1120} height={1400} />
+                {imageZoom && <ImageZoom src={seriesImage(i.img)} alt={tr(i.cap)} />}
                 {!minimal && <a className="spot-label" href={`#${i.sku}`} style={{ left: `${i.x}%`, top: `${i.y}%`, translate: "-50% 0" }}>{displaySku(i.sku)} · {tr(i.name)}</a>}</div>
               {!hideInteriorCaptions && <figcaption className={nativeNames?.[i.sku] ? "native-caption" : undefined}>
                 {nativeNames?.[i.sku] ? <b className="sku">{displaySku(i.sku)}</b> : minimal ? <b>{displaySku(i.sku)} · {tr(i.name)}</b> : <><b>{tr(i.cap)}</b><span>{tr(i.sub)}</span></>}

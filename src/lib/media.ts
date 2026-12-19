@@ -38,6 +38,7 @@ import japanKoiRoom from "@/assets/japan-koi-current-room.jpg.asset.json";
 import japanFujiRoom from "@/assets/japan-fuji-current-room.jpg.asset.json";
 import japanKoiCloser from "@/assets/japan-koi-smaller-closer-room.jpg.asset.json";
 import japanFujiCloser from "@/assets/japan-fuji-smaller-closer-room.jpg.asset.json";
+import japanFujiLowMarked from "@/assets/japan-fuji-low-marked-room.jpg.asset.json";
 import georgiaVineLower from "@/assets/georgia-vine-lower-room.jpg.asset.json";
 import georgiaVine from "@/assets/georgia-vine-interior.jpg";
 import georgiaSun from "@/assets/georgia-sun-interior.jpg";
@@ -100,6 +101,7 @@ const images: Record<string, string> = {
   "japan-fuji-current-room": japanFujiRoom.url,
   "japan-koi-smaller-closer-room": japanKoiCloser.url,
   "japan-fuji-smaller-closer-room": japanFujiCloser.url,
+  "japan-fuji-low-marked-room": japanFujiLowMarked.url,
 };
 
 /** Bundled visualizations override legacy media without changing catalog identifiers. */
