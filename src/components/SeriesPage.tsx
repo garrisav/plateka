@@ -6,7 +6,7 @@ import installSteps from "@/assets/installation-steps.png.asset.json";
 import { ProductNativeName, type NativeName } from "./NativeName";
 import { ImageZoom } from "./ImageZoom";
 
-export function SeriesPage({ s, minimal = false, imageOverrides, interiorImageOverrides, greeting, nativeNames, hideInteriorCaptions = false, imageZoom = false, catalogNote, sizingNote = true }: { s: Series; minimal?: boolean; imageOverrides?: Record<string, string>; interiorImageOverrides?: Record<string, string>; greeting?: NativeName; nativeNames?: Record<string, NativeName>; hideInteriorCaptions?: boolean; imageZoom?: boolean; catalogNote?: string; sizingNote?: boolean }) {
+export function SeriesPage({ s, minimal = false, imageOverrides, interiorImageOverrides, heroImagePosition, greeting, nativeNames, hideInteriorCaptions = false, imageZoom = false, catalogNote, sizingNote = true }: { s: Series; minimal?: boolean; imageOverrides?: Record<string, string>; interiorImageOverrides?: Record<string, string>; heroImagePosition?: string; greeting?: NativeName; nativeNames?: Record<string, NativeName>; hideInteriorCaptions?: boolean; imageZoom?: boolean; catalogNote?: string; sizingNote?: boolean }) {
   const placementCopy = {"georgia": "В ресторане, винном баре или дома за большим столом. Лоза и резьба продолжают тепло дерева, керамики и грузинского застолья.", "italy": "В тратории, кофейне или на домашней кухне. Олива, вино и лавр перекликаются с керамикой, тёплой штукатуркой и привычкой собираться за столом.", "china": "В чайной, ресторане или спокойной гостиной. Бамбук и меандр связывают белую накладку с тёмным деревом, фарфором и мягким светом.", "japan": "У стойки, в чайной или в тихом домашнем кабинете. Карпы кои, гинкго и Фудзи дополняют бумажный свет, керамику и сдержанные природные оттенки."};
   const placementIntro = { georgia: "Там, где стена уже рассказывает историю, а белая панель выбивается из неё.", italy: "Когда в комнате уже есть тепло и вкус, хочется, чтобы даже выключатель был к месту.", china: "Между фарфором, деревом и мягким светом найдётся место и для маленькой продуманной детали.", japan: "Спокойствие комнаты складывается из мелочей. Пусть розетки и выключатели тоже его поддерживают." };
   const lang = useLang();
@@ -26,7 +26,7 @@ export function SeriesPage({ s, minimal = false, imageOverrides, interiorImageOv
           </div>}
         </div>
         <figure className={`hero-media${s.hero.square ? " square" : ""}`}>
-          <img src={seriesImage(s.hero.img)} alt={tr(s.hero.alt)} width={s.hero.square ? 900 : 1120} height={s.hero.square ? 900 : 1400} />
+          <img src={seriesImage(s.hero.img)} alt={tr(s.hero.alt)} width={s.hero.square ? 900 : 1120} height={s.hero.square ? 900 : 1400} style={heroImagePosition ? { objectPosition: heroImagePosition } : undefined} />
           {greeting && <figcaption className="greeting-translation">* {tr(greeting.translation)}</figcaption>}
         </figure>
       </div>

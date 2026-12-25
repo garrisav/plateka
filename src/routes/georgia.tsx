@@ -4,7 +4,7 @@ import { SERIES, pageHead } from "@/lib/catalog";
 
 export const Route = createFileRoute("/georgia")({
   head: () => pageHead(SERIES.georgia.title, SERIES.georgia.lead),
-  component: () => <SeriesPage s={SERIES.georgia} minimal hideInteriorCaptions imageZoom greeting={{
+  component: () => <SeriesPage s={SERIES.georgia} minimal hideInteriorCaptions imageZoom heroImagePosition="center 38%" greeting={{
     lang: "ka", text: "მობრძანდით!", translation: "Добро пожаловать!",
   }} nativeNames={{
     "GE-01": { lang: "ka", text: "ვაზი", translation: "Виноградная лоза" },
@@ -16,6 +16,6 @@ export const Route = createFileRoute("/georgia")({
     "ge-int-plug.jpg": "georgia-page-window",
   }} imageOverrides={{
     "ge-int-plug.jpg": "georgia-vine-low-room",
-    "ge-int-switch.jpg": "georgia-carving-current-interior",
+    "ge-int-switch.jpg": "home-deer-painting-lower",
   }} />,
 });
