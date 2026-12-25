@@ -38,7 +38,7 @@ export const SERIES: Record<Series["theme"], Series> = {
       { sku: "IT-04", name: "Чеснок", kind: "Розетка", where: "Прихожая, спальня", img: "it-liliya.jpg" },
     ],
     interiors: [
-      { img: "italy-entry-interior.jpg", x: 77, y: 42, sku: "IT-01", name: "Лавр", cap: "Выключатель «Лавр» у входа", sub: "Розовая стена, мрамор и тёмное дерево" },
+      { img: "italy-entry-interior.jpg", x: 68, y: 42, sku: "IT-01", name: "Лавр", cap: "Выключатель «Лавр» у входа", sub: "Розовая стена, мрамор и тёмное дерево" },
       { img: "italy-buffet-interior.jpg", x: 73.65, y: 54.36, sku: "IT-02", name: "Олива", cap: "Розетка «Олива» у буфета", sub: "Оливковая штукатурка, керамика и натюрморт" },
     ],
     intTitle: "В интерьере",

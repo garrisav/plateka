@@ -1,6 +1,6 @@
 import chinaHomeBambooSwitch from "@/assets/china-home-bamboo-switch.png.asset.json";
 import georgiaGallery from "@/assets/georgia-distinct-gallery.jpg.asset.json";
-import italyGallery from "@/assets/italy-distinct-gallery.jpg.asset.json";
+import italyGallery from "@/assets/italy-laurel-gallery-left.jpg.asset.json";
 import chinaGallery from "@/assets/china-distinct-gallery.jpg.asset.json";
 import japanGallery from "@/assets/japan-distinct-gallery.jpg.asset.json";
 import officeReception from "@/assets/offices-reception-balanced.png.asset.json";
@@ -29,7 +29,7 @@ import italyGarlic from "@/assets/italy-garlic-v2-original.jpeg.asset.json";
 import italyOliveReviewed from "@/assets/italy-olive-reviewed-interior.jpg";
 import italyAcanthusReviewed from "@/assets/italy-acanthus-reviewed-interior.jpg";
 import italyOliveRoomV2 from "@/assets/italy-olive-closer-room.jpg.asset.json";
-import italyLaurelRoomV2 from "@/assets/italy-laurel-closer-room.jpg.asset.json";
+import italyLaurelRoomV2 from "@/assets/italy-laurel-top-left.jpg.asset.json";
 import italyOliveLow from "@/assets/italy-olive-low-room.jpg.asset.json";
 import georgiaVineLow from "@/assets/georgia-vine-low-room.jpg.asset.json";
 import chinaBambooLow from "@/assets/china-bamboo-low-room.jpg.asset.json";
