@@ -1,5 +1,12 @@
 # Plateka visual refresh
 
+## Single level zoom and homepage alignment
+
+- [x] Rewrite the homepage detail section in a natural voice in three languages and remove example pills.
+- [x] Simplify interior zoom and add fixed catalog enlargement with close only.
+- [x] Use current country room images on the homepage, choosing switches where available.
+- [x] Test zoom and homepage on desktop, mobile and all three languages, then commit.
+
 ## Shared interior placement and direct zoom
 
 - [x] Show zoom only on lower interior images across Japan, Italy, Georgia and China, opening enlarged and centered on the product.
