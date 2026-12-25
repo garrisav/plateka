@@ -82,9 +82,9 @@ export const SERIES: Record<Series["theme"], Series> = {
 };
 
 export const OFFICE_CARDS: Card[] = [
-  { sku: "OF-02", name: "GEARLAB", kind: "Выключатель", where: "Переговорная", img: "offices-gear-switch" },
-  { sku: "OF-04", name: "slacky", kind: "Выключатель", where: "Ресепшен", img: "offices-orbit-switch" },
-  { sku: "OF-01", name: "SPLATY", kind: "Розетка", where: "Зона отдыха", img: "offices-wave-outlet" },
+  { sku: "OF-02", name: "Схема", kind: "Выключатель", where: "Переговорная", img: "offices-gear-switch" },
+  { sku: "OF-04", name: "Диалог", kind: "Выключатель", where: "Ресепшен", img: "offices-orbit-switch" },
+  { sku: "OF-01", name: "Волна", kind: "Розетка", where: "Зона отдыха", img: "offices-wave-outlet" },
 ];
 
 export const ORDER_OPTIONS: [string, string][] = [

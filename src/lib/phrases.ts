@@ -2,6 +2,9 @@
 // Visible text must not contain hyphens or dashes.
 type P = { en: string; he: string };
 export const PHRASES: Record<string, P> = {
+  "Схема": { en: "Circuit", he: "מעגל" },
+  "Диалог": { en: "Dialogue", he: "דיאלוג" },
+  "Выключатель «Схема» в переговорной": { en: "Circuit switch in the meeting room", he: "מתג מעגל בחדר הישיבות" },
   "Создадим накладки для розеток и выключателей по вашей айдентике. Название, фирменный символ или история команды станут частью интерьера и подчеркнут культуру компании.": {"en": "We can create outlet and switch covers around your company identity. Your name, a brand symbol or your team’s story can become part of the interior and express your company culture.", "he": "נוכל ליצור כיסויים לשקעים ולמתגים לפי הזהות שלכם. שם החברה, סמל המותג או סיפור הצוות יהפכו לחלק מהחלל ויבטאו את תרבות החברה."},
   "SPLATY, GEARLAB и slacky: вымышленные примеры, а не проекты для реальных компаний.": {"en": "SPLATY, GEARLAB and slacky are fictional examples, not projects for real companies.", "he": "SPLATY, GEARLAB ו־slacky הם דוגמאות בדיוניות, לא פרויקטים לחברות אמיתיות."},
   "Выключатель GEARLAB в переговорной": {"en": "GEARLAB switch in the meeting room", "he": "מתג GEARLAB בחדר הישיבות"},
