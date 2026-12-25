@@ -2,6 +2,10 @@
 // Visible text must not contain hyphens or dashes.
 type P = { en: string; he: string };
 export const PHRASES: Record<string, P> = {
+  "Когда в комнате уже есть тепло и вкус, хочется, чтобы даже выключатель был к месту.": {"en": "When a room already has warmth and character, even the light switch should feel at home.", "he": "כשבחדר כבר יש חום וטעם, גם מתג האור צריך להרגיש שייך."},
+  "Между фарфором, деревом и мягким светом найдётся место и для маленькой продуманной детали.": {"en": "Among porcelain, wood and soft light, there is room for one more thoughtfully chosen detail.", "he": "בין פורצלן, עץ ואור רך, יש מקום גם לפרט קטן שנבחר במחשבה."},
+  "Спокойствие комнаты складывается из мелочей. Пусть розетки и выключатели тоже его поддерживают.": {"en": "A room’s calm comes from its smallest details. Let the outlets and switches be part of it too.", "he": "השקט בחדר נוצר מהפרטים הקטנים. גם השקעים והמתגים יכולים להיות חלק ממנו."},
+
   "Выключатель «Диалог» у ресепшена": { en: "Dialogue switch at reception", he: "מתג דיאלוג ליד הקבלה" },
   "В ресторане, винном баре или дома за большим столом. Лоза и резьба продолжают тепло дерева, керамики и грузинского застолья.": {"en": "In a restaurant, wine bar or around a large table at home. Vines and carved relief echo the warmth of wood, ceramics and a Georgian feast.", "he": "במסעדה, בבר יין או סביב שולחן גדול בבית. גפנים ותבליטים ממשיכים את החום של העץ, הקרמיקה והסעודה הגאורגית."},
   "В тратории, кофейне или на домашней кухне. Олива, вино и лавр перекликаются с керамикой, тёплой штукатуркой и привычкой собираться за столом.": {"en": "In a trattoria, café or home kitchen. Olive, wine and laurel echo ceramics, warm plaster and the pleasure of gathering around a table.", "he": "בטרטוריה, בבית קפה או במטבח הביתי. זית, יין ודפנה מתחברים לקרמיקה, לטיח החם ולהנאה שבמפגש סביב השולחן."},

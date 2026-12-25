@@ -6,13 +6,15 @@ import installSteps from "@/assets/installation-steps.png.asset.json";
 import { ProductNativeName, type NativeName } from "./NativeName";
 import { ImageZoom } from "./ImageZoom";
 
-export function SeriesPage({ s, minimal = false, imageOverrides, greeting, nativeNames, hideInteriorCaptions = false, imageZoom = false, catalogNote, sizingNote = true }: { s: Series; minimal?: boolean; imageOverrides?: Record<string, string>; greeting?: NativeName; nativeNames?: Record<string, NativeName>; hideInteriorCaptions?: boolean; imageZoom?: boolean; catalogNote?: string; sizingNote?: boolean }) {
+export function SeriesPage({ s, minimal = false, imageOverrides, interiorImageOverrides, greeting, nativeNames, hideInteriorCaptions = false, imageZoom = false, catalogNote, sizingNote = true }: { s: Series; minimal?: boolean; imageOverrides?: Record<string, string>; interiorImageOverrides?: Record<string, string>; greeting?: NativeName; nativeNames?: Record<string, NativeName>; hideInteriorCaptions?: boolean; imageZoom?: boolean; catalogNote?: string; sizingNote?: boolean }) {
   const placementCopy = {"georgia": "В ресторане, винном баре или дома за большим столом. Лоза и резьба продолжают тепло дерева, керамики и грузинского застолья.", "italy": "В тратории, кофейне или на домашней кухне. Олива, вино и лавр перекликаются с керамикой, тёплой штукатуркой и привычкой собираться за столом.", "china": "В чайной, ресторане или спокойной гостиной. Бамбук и меандр связывают белую накладку с тёмным деревом, фарфором и мягким светом.", "japan": "У стойки, в чайной или в тихом домашнем кабинете. Карпы кои, гинкго и Фудзи дополняют бумажный свет, керамику и сдержанные природные оттенки."};
+  const placementIntro = { georgia: "Там, где стена уже рассказывает историю, а белая панель выбивается из неё.", italy: "Когда в комнате уже есть тепло и вкус, хочется, чтобы даже выключатель был к месту.", china: "Между фарфором, деревом и мягким светом найдётся место и для маленькой продуманной детали.", japan: "Спокойствие комнаты складывается из мелочей. Пусть розетки и выключатели тоже его поддерживают." };
   const lang = useLang();
   const tr = useTr();
   const title = tr(s.title);
   const seriesHeading = lang === "en" ? `The ${title} series` : lang === "he" ? `סדרת ${title}` : `Серия «${title}»`;
   const seriesImage = (name: string) => imageSrc(imageOverrides?.[name] ?? name);
+  const interiorImage = (name: string) => imageSrc(interiorImageOverrides?.[name] ?? imageOverrides?.[name] ?? name);
   return (
     <Layout theme={s.theme}>
       <div className={`wrap hero${greeting ? " native-series" : ""}`}>
@@ -38,8 +40,8 @@ export function SeriesPage({ s, minimal = false, imageOverrides, greeting, nativ
         <div className="interiors">
           {s.interiors?.map((i) => (
             <figure className="int" key={i.img}>
-              <div className="frame"><img src={seriesImage(i.img)} alt={tr(i.cap)} loading="lazy" width={1120} height={1400} />
-                {imageZoom && <ImageZoom src={seriesImage(i.img)} alt={tr(i.cap)} x={i.x} y={i.y} />}
+              <div className="frame"><img src={interiorImage(i.img)} alt={tr(i.cap)} loading="lazy" width={1120} height={1400} />
+                {imageZoom && <ImageZoom src={interiorImage(i.img)} alt={tr(i.cap)} x={i.x} y={i.y} />}
                 {!minimal && <a className="spot-label" href={`#${i.sku}`} style={{ left: `${i.x}%`, top: `${i.y}%`, translate: "-50% 0" }}>{displaySku(i.sku)} · {tr(i.name)}</a>}</div>
               {!hideInteriorCaptions && <figcaption className={nativeNames?.[i.sku] ? "native-caption" : undefined}>
                 {nativeNames?.[i.sku] ? <b className="sku">{displaySku(i.sku)}</b> : minimal ? <b>{displaySku(i.sku)} · {tr(i.name)}</b> : <><b>{tr(i.cap)}</b><span>{tr(i.sub)}</span></>}
@@ -51,7 +53,7 @@ export function SeriesPage({ s, minimal = false, imageOverrides, greeting, nativ
         <p className="mock-note">{tr("Визуализации показывают, как декоративные накладки могут выглядеть в интерьере.")}</p>
       </div></section>
       <section className="dark"><div className="wrap split">
-        <div><h2>{tr("Где это уместно")}</h2><p>{tr("Там, где стена уже рассказывает историю, а белая панель выбивается из неё.")}</p></div>
+        <div><h2>{tr("Где это уместно")}</h2><p>{tr(placementIntro[s.theme])}</p></div>
         <p>{tr(placementCopy[s.theme])}</p>
       </div></section>
       <section className="install"><div className="wrap">
