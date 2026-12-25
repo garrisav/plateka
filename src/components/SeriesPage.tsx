@@ -7,6 +7,7 @@ import { ProductNativeName, type NativeName } from "./NativeName";
 import { ImageZoom } from "./ImageZoom";
 
 export function SeriesPage({ s, minimal = false, imageOverrides, greeting, nativeNames, hideInteriorCaptions = false, imageZoom = false, catalogNote, sizingNote = true }: { s: Series; minimal?: boolean; imageOverrides?: Record<string, string>; greeting?: NativeName; nativeNames?: Record<string, NativeName>; hideInteriorCaptions?: boolean; imageZoom?: boolean; catalogNote?: string; sizingNote?: boolean }) {
+  const placementCopy = {"georgia": "В ресторане, винном баре или дома за большим столом. Лоза и резьба продолжают тепло дерева, керамики и грузинского застолья.", "italy": "В тратории, кофейне или на домашней кухне. Олива, вино и лавр перекликаются с керамикой, тёплой штукатуркой и привычкой собираться за столом.", "china": "В чайной, ресторане или спокойной гостиной. Бамбук и меандр связывают белую накладку с тёмным деревом, фарфором и мягким светом.", "japan": "У стойки, в чайной или в тихом домашнем кабинете. Карпы кои, гинкго и Фудзи дополняют бумажный свет, керамику и сдержанные природные оттенки."};
   const lang = useLang();
   const tr = useTr();
   const title = tr(s.title);
@@ -47,11 +48,11 @@ export function SeriesPage({ s, minimal = false, imageOverrides, greeting, nativ
             </figure>
           ))}
         </div>
-        <p className="mock-note">{tr("Интерьеры созданы как визуализации для каталога. Посадку, материал и крепление по ним не проверить: это делаем по фото вашей панели.")}</p>
+        <p className="mock-note">{tr("Визуализации показывают, как декоративные накладки могут выглядеть в интерьере.")}</p>
       </div></section>
       <section className="dark"><div className="wrap split">
         <div><h2>{tr("Где это уместно")}</h2><p>{tr("Там, где стена уже рассказывает историю, а белая панель выбивается из неё.")}</p></div>
-        <ul className="places">{s.places.map((p) => <li key={p}>{tr(p)}</li>)}</ul>
+        <p>{tr(placementCopy[s.theme])}</p>
       </div></section>
       <section className="install"><div className="wrap">
         <div className="sec-head"><h2>{tr("Как установить")}</h2></div>

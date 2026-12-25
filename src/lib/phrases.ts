@@ -2,6 +2,11 @@
 // Visible text must not contain hyphens or dashes.
 type P = { en: string; he: string };
 export const PHRASES: Record<string, P> = {
+  "В ресторане, винном баре или дома за большим столом. Лоза и резьба продолжают тепло дерева, керамики и грузинского застолья.": {"en": "In a restaurant, wine bar or around a large table at home. Vines and carved relief echo the warmth of wood, ceramics and a Georgian feast.", "he": "במסעדה, בבר יין או סביב שולחן גדול בבית. גפנים ותבליטים ממשיכים את החום של העץ, הקרמיקה והסעודה הגאורגית."},
+  "В тратории, кофейне или на домашней кухне. Олива, вино и лавр перекликаются с керамикой, тёплой штукатуркой и привычкой собираться за столом.": {"en": "In a trattoria, café or home kitchen. Olive, wine and laurel echo ceramics, warm plaster and the pleasure of gathering around a table.", "he": "בטרטוריה, בבית קפה או במטבח הביתי. זית, יין ודפנה מתחברים לקרמיקה, לטיח החם ולהנאה שבמפגש סביב השולחן."},
+  "В чайной, ресторане или спокойной гостиной. Бамбук и меандр связывают белую накладку с тёмным деревом, фарфором и мягким светом.": {"en": "In a tea room, restaurant or restful living room. Bamboo and meander connect the white cover with dark wood, porcelain and soft light.", "he": "בחדר תה, במסעדה או בסלון רגוע. במבוק ומיאנדר מחברים את הכיסוי הלבן לעץ כהה, לפורצלן ולאור רך."},
+  "У стойки, в чайной или в тихом домашнем кабинете. Карпы кои, гинкго и Фудзи дополняют бумажный свет, керамику и сдержанные природные оттенки.": {"en": "By a counter, in a tea room or a quiet home study. Koi, ginkgo and Fuji complement paper lantern light, ceramics and understated natural tones.", "he": "ליד הדלפק, בחדר תה או בחדר עבודה שקט בבית. קוי, גינקו ופוג׳י משלימים אור של פנסי נייר, קרמיקה וגוונים טבעיים מאופקים."},
+
   "Схема": { en: "Circuit", he: "מעגל" },
   "Диалог": { en: "Dialogue", he: "דיאלוג" },
   "Выключатель «Схема» в переговорной": { en: "Circuit switch in the meeting room", he: "מתג מעגל בחדר הישיבות" },
@@ -49,7 +54,7 @@ export const PHRASES: Record<string, P> = {
   // Series page
   "Дизайны серии": { en: "Series designs", he: "עיצובי הסדרה" },
   "В интерьере": { en: "In the interior", he: "בחלל" },
-  "Интерьеры созданы как визуализации для каталога. Посадку, материал и крепление по ним не проверить: это делаем по фото вашей панели.": { en: "The interiors are catalog visualizations. Fit, material and mounting cannot be judged from them: we check those from a photo of your panel.", he: "החללים הם הדמיות לקטלוג. לא ניתן לבדוק לפיהם התאמה, חומר והרכבה: את זה אנו בודקים לפי תמונה של הפנל שלכם." },
+  "Визуализации показывают, как декоративные накладки могут выглядеть в интерьере.": { en: "These visualizations show how decorative covers can look in an interior.", he: "ההדמיות מראות כיצד כיסויים דקורטיביים יכולים להיראות בחלל." },
   "Розетка «Бамбук» в чайной": { en: "Bamboo outlet in the tea room", he: "שקע במבוק בחדר התה" },
   "Розетка «Бамбук» на нефритовой стене чайной с пейзажем и фарфором": { en: "Bamboo outlet on the jade wall of a tea room with a landscape and porcelain", he: "שקע במבוק על קיר ירקן בחדר תה עם ציור נוף וחרסינה" },
   "Как установить": { en: "How to install", he: "איך מתקינים" },

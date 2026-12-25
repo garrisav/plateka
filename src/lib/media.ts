@@ -2,7 +2,7 @@ import officeGear from "@/assets/offices-gearlab-identity.png.asset.json";
 import officeOrbit from "@/assets/offices-slacky-identity.png.asset.json";
 import officeWave from "@/assets/offices-splaty-identity.png.asset.json";
 import officeMeeting from "@/assets/offices-meeting-room-identity.png.asset.json";
-import officeLounge from "@/assets/offices-lounge-room-identity.png.asset.json";
+import officeLounge from "@/assets/offices-lounge-smaller.png.asset.json";
 import italyBuffet from "@/assets/italy-buffet-interior.jpg";
 import italyEntry from "@/assets/italy-entry-interior.jpg";
 import chinaTea from "@/assets/china-tea-interior.jpg";

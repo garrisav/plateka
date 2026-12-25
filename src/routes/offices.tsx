@@ -31,12 +31,12 @@ function Offices() {
       <section><div className="wrap">
         <div className="sec-head"><h2>{tr("В интерьере")}</h2></div>
         <div className="interiors">
-          {[{ img: "offices-meeting-room", alt: "Выключатель «Схема» в переговорной", x: 67.4, y: 33.9 }, { img: "offices-lounge-room", alt: "Розетка «Волна» в зоне отдыха", x: 69.4, y: 64.1 }].map((room) => <figure className="int" key={room.img}><div className="frame">
+          {[{ img: "offices-meeting-room", alt: "Выключатель «Схема» в переговорной", x: 67.4, y: 33.9 }, { img: "offices-lounge-room", alt: "Розетка «Волна» в зоне отдыха", x: 69.4, y: 65.8 }].map((room) => <figure className="int" key={room.img}><div className="frame">
             <img src={imageSrc(room.img)} alt={tr(room.alt)} loading="lazy" width={1152} height={1440} />
             <ImageZoom src={imageSrc(room.img)} alt={tr(room.alt)} x={room.x} y={room.y} />
           </div></figure>)}
         </div>
-        <p className="mock-note">{tr("Интерьеры созданы как визуализации для каталога. Посадку, материал и крепление по ним не проверить: это делаем по фото вашей панели.")}</p>
+        <p className="mock-note">{tr("Визуализации показывают, как декоративные накладки могут выглядеть в интерьере.")}</p>
       </div></section>
       <section className="dark"><div className="wrap split">
         <div><h2>{tr("Где это уместно")}</h2><p>{tr("В переговорной, у входа и там, где команда делает паузу. Орнамент может продолжить характер офиса или стать частью вашей айдентики.")}</p></div>

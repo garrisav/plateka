@@ -1,5 +1,11 @@
 # Plateka visual refresh
 
+## Placement and visualization refinement
+
+- [x] Replace country placement pills with translated prose.
+- [x] Reduce the office lounge outlet and verify its zoom.
+- [x] Replace the inaccurate visualization note across thematic pages and verify languages.
+
 ## Offices redesign
 
 - [x] Explain custom identity covers and how they express company culture in all three languages.
