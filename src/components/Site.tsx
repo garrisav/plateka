@@ -52,7 +52,7 @@ export function Layout({ theme, children }: { theme: string; children: ReactNode
 export function CatalogNote({ customOrder = false, text }: { customOrder?: boolean; text?: string | undefined }) {
   const tr = useTr();
   return (
-    <p className="mock-note catalog-note">{tr(text ?? "Цена указана за одну декоративную накладку. Накладка клеится поверх квадратной панели. Штатная рамка, клавиша и механизм остаются на месте. Перед заказом пришлите фото вашей панели, чтобы мы подтвердили размер и посадку.")}{customOrder && tr(" Для индивидуального дизайна итоговая цена зависит от количества накладок и сложности знака.")}</p>
+    <p className="mock-note catalog-note">{tr(text ?? "Цена указана за одну декоративную накладку. Накладка клеится поверх квадратной панели. Штатная рамка, клавиша и механизм остаются на месте. Размеры накладок смотрите ниже.")}{customOrder && tr(" Для индивидуального дизайна итоговая цена зависит от количества накладок и сложности знака.")}</p>
   );
 }
 

@@ -49,7 +49,7 @@ export const PHRASES: Record<string, P> = {
   // Layout
   "Dress your plate · декор для розеток и выключателей": { en: "Dress your plate · decor for outlets and switches", he: "Dress your plate · עיטור לשקעים ולמתגים" },
   "Мы не делаем розетки и выключатели и не вмешиваемся в электрику. На сайте представлены визуализации дизайна, а не фото готового изделия.": { en: "We do not make outlets or switches and never touch the wiring. The site shows design visualizations, not photos of finished products.", he: "איננו מייצרים שקעים ומתגים ואיננו נוגעים בחשמל. באתר מוצגות הדמיות של העיצוב, ולא צילומים של מוצר מוגמר." },
-  "Цена указана за одну декоративную накладку. Накладка клеится поверх квадратной панели. Штатная рамка, клавиша и механизм остаются на месте. Перед заказом пришлите фото вашей панели, чтобы мы подтвердили размер и посадку.": { en: "The price is for one decorative cover. The cover sticks on top of a square panel. The original frame, rocker and mechanism stay in place. Before ordering, send a photo of your panel so we can confirm the size and fit.", he: "המחיר הוא לכיסוי דקורטיבי אחד. הכיסוי מודבק מעל פנל מרובע. המסגרת המקורית, הלחצן והמנגנון נשארים במקומם. לפני ההזמנה שלחו לנו תמונה של הפנל, כדי שנאשר את המידה וההתאמה." },
+  "Цена указана за одну декоративную накладку. Накладка клеится поверх квадратной панели. Штатная рамка, клавиша и механизм остаются на месте. Размеры накладок смотрите ниже.": { en: "The price is for one decorative cover. The cover sticks on top of a square panel. The original frame, rocker and mechanism stay in place. See the cover dimensions below.", he: "המחיר הוא לכיסוי דקורטיבי אחד. הכיסוי מודבק מעל פנל מרובע. המסגרת המקורית, הלחצן והמנגנון נשארים במקומם. ראו את מידות הכיסויים בהמשך העמוד." },
   " Для индивидуального дизайна итоговая цена зависит от количества накладок и сложности знака.": { en: " For a custom design, the final price depends on the number of covers and the complexity of the logo.", he: " בעיצוב אישי המחיר הסופי תלוי בכמות הכיסויים ובמורכבות הלוגו." },
   "белая накладка на квадратной панели": { en: "white cover on a square panel", he: "כיסוי לבן על פנל מרובע" },
   "Скоро": { en: "Soon", he: "בקרוב" },
@@ -133,7 +133,7 @@ export const PHRASES: Record<string, P> = {
   "Суши бар": { en: "Sushi bar", he: "בר סושי" }, "Рамен бар": { en: "Ramen bar", he: "בר ראמן" }, "Спальня": { en: "Bedroom", he: "חדר שינה" },
   "Пекарня": { en: "Bakery", he: "מאפייה" },
   // Home
-  "Каталог · осень 2026": { en: "Catalog · autumn 2026", he: "קטלוג · סתיו 2026" },
+  "Каталог · зима-весна 2027": { en: "Catalog · winter and spring 2027", he: "קטלוג · חורף ואביב 2027" },
   "Декоративные накладки для розеток и выключателей": { en: "Decorative covers for outlets and switches", he: "כיסויים דקורטיביים לשקעים ולמתגים" },
   "Клеятся поверх штатной панели. Без помощи электрика и без замены фурнитуры.": { en: "They stick on top of the existing panel. No electrician needed and no hardware replacement.", he: "מודבקים מעל הפנל הקיים. ללא צורך בחשמלאי וללא החלפת אביזרים." },
   "Визуализация чайной комнаты с зелёной стеной и розеткой «Бамбук»": { en: "Visualization of a tea room with a green wall and the Bamboo outlet", he: "הדמיה של חדר תה עם קיר ירוק ושקע במבוק" },
@@ -144,7 +144,7 @@ export const PHRASES: Record<string, P> = {
   "Под айдентику команды": { en: "Built around your team identity", he: "לפי המיתוג של הצוות" },
   "Визуализация розетки «Олива» на стене с натюрмортом у деревянного буфета": { en: "Visualization of the Olive outlet on a wall with a still life by a wooden sideboard", he: "הדמיה של שקע זית על קיר עם טבע דומם ליד מזנון עץ" },
   "Детали тоже имеют значение": { en: "The small details matter, too", he: "גם הפרטים הקטנים חשובים" },
-  "Вы выбираете цвет стен, свет и мебель. А розетки и выключатели часто остаются просто белыми квадратами. Накладка с орнаментом помогает им стать частью комнаты, а не случайной деталью на стене.": { en: "You choose the wall colors, lighting and furniture. Yet outlets and switches often stay plain white squares. A patterned cover helps them feel part of the room, rather than an afterthought on the wall.", he: "אתם בוחרים את צבע הקירות, את התאורה ואת הרהיטים. אבל השקעים והמתגים נשארים לעיתים קרובות ריבועים לבנים פשוטים. כיסוי עם עיטור עוזר להם להשתלב בחדר, במקום להיראות כמו פרט מקרי על הקיר." },
+  "Вы выбираете цвет стен, свет и мебель. А розетки и выключатели часто остаются просто белыми квадратами. Накладка с орнаментом помогает им стать частью комнаты а не случайной деталью на стене.": { en: "You choose the wall colors, lighting and furniture. Yet outlets and switches often stay plain white squares. A patterned cover helps them feel part of the room rather than an afterthought on the wall.", he: "אתם בוחרים את צבע הקירות, את התאורה ואת הרהיטים. אבל השקעים והמתגים נשארים לעיתים קרובות ריבועים לבנים פשוטים. כיסוי עם עיטור עוזר להם להשתלב בחדר במקום להיראות כמו פרט מקרי על הקיר." },
   "Как это работает": { en: "How it works", he: "איך זה עובד" },
   "Пришлите фото панели": { en: "Send a photo of your panel", he: "שלחו תמונה של הפנל" },
   "Сверху, без сильного наклона. По нему подтвердим размер и посадку.": { en: "Straight on, without a strong angle. We will use it to confirm the size and fit.", he: "מלפנים, בלי זווית חדה. לפיה נאשר את המידה וההתאמה." },

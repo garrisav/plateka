@@ -20,13 +20,13 @@ function Home() {
     { to: "/georgia", k: "nav.georgia", ru: "Грузия", img: "georgia-carving-current-interior", sub: SERIES.georgia.cards.map((c) => tr(c.name)).join(", "), wide: true },
     { to: "/italy", k: "nav.italy", ru: "Италия", img: "italy-laurel-v2-room", sub: SERIES.italy.cards.map((c) => tr(c.name)).join(", ") },
     { to: "/japan", k: "nav.japan", ru: "Япония", img: "japan-koi-smaller-closer-room", sub: SERIES.japan.cards.map((c) => tr(c.name)).join(", ") },
-    { to: "/offices", k: "nav.offices", ru: "Офисы", img: "of-2.jpg", sub: "Под айдентику команды" },
+    { to: "/offices", k: "nav.offices", ru: "Офисы", img: "offices-meeting-room", sub: "Под айдентику команды" },
   ] as const;
   return (
     <Layout theme="georgia">
       <div className="wrap hero">
         <div>
-          <p className="kicker">{tr("Каталог · осень 2026")}</p>
+          <p className="kicker">{tr("Каталог · зима-весна 2027")}</p>
            <h1>{tr("Декоративные накладки для розеток и выключателей")}</h1>
            <p className="lead">{tr("Клеятся поверх штатной панели. Без помощи электрика и без замены фурнитуры.")}</p>
         </div>
@@ -48,7 +48,7 @@ function Home() {
          <img className="context-image" src={imageSrc("italy-laurel-v2-room")} alt={tr(SERIES.italy.hero.alt)} loading="lazy" width={1120} height={1400} />
         <div>
           <h2>{tr("Детали тоже имеют значение")}</h2>
-          <p className="lead">{tr("Вы выбираете цвет стен, свет и мебель. А розетки и выключатели часто остаются просто белыми квадратами. Накладка с орнаментом помогает им стать частью комнаты, а не случайной деталью на стене.")}</p>
+          <p className="lead">{tr("Вы выбираете цвет стен, свет и мебель. А розетки и выключатели часто остаются просто белыми квадратами. Накладка с орнаментом помогает им стать частью комнаты а не случайной деталью на стене.")}</p>
         </div>
       </div></section>
       <section className="band"><div className="wrap">
