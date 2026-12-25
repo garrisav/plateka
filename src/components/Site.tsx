@@ -78,8 +78,15 @@ function SizingDrawing({ wide }: { wide: boolean }) {
     <svg viewBox="0 0 280 185" role="img" aria-label={`${title} ${tr("ширина -- мм, высота -- мм, длина -- мм.")}`}>
       <g fill="none" stroke="currentColor" strokeWidth="1.4">
         <rect x={left} y="38" width={width} height="96" rx="6" className="sizing-panel" />
-        <rect x={left + 12} y="50" width={width - 24} height="72" rx="3" />
-        {wide && <path d="M115 50v72" />}
+        <rect x={wide ? 83 : left + 12} y={wide ? 54 : 50} width={wide ? 64 : width - 24} height={wide ? 64 : 72} rx="3" />
+        {wide && <>
+          <circle cx="115" cy="86" r="27" />
+          <g fill="currentColor" stroke="none">
+            <circle cx="103" cy="83" r="3.5" />
+            <circle cx="127" cy="83" r="3.5" />
+            <circle cx="115" cy="98" r="3.5" />
+          </g>
+        </>}
         <path d={`M${left} 26v-10m${left + width} 10v-10M${left} 21h${width}m-${width - 4} -3l-4 3 4 3m${width - 8} -6l4 3 -4 3`} />
         <path d={`M${left - 12} 38h-10m10 96h-10m5 -96v96m-3 -92l3 -4 3 4m-6 88l3 4 3 -4`} />
         <rect x="218" y="38" width="12" height="96" rx="2" className="sizing-panel" />

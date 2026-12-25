@@ -2,6 +2,7 @@
 
 ## China sizing disclaimer trial
 
+- [x] Correct the wide-panel diagram to one centered outlet matching the supplied reference, then verify and commit.
 - [x] Replace the rejected text layout with a compact illustrated sizing guide and check desktop, mobile and translations.
 - [x] Separate price from three sizing lines and emphasize key details, then verify in three languages and on mobile.
 - [x] Replace China catalog photo request with standard and wide panel dimensions and custom sizing note in all three languages.
