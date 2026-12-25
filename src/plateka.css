@@ -118,7 +118,12 @@ html[dir="rtl"] .spot{transform:translate(50%,-50%)}
 .catalog-note{max-width:100ch}
 .catalog-sizing-note{max-width:100%;line-height:1.7}
 .catalog-sizing-note p{margin:0}
-.catalog-sizing-note .sizing-details{display:grid;gap:.35rem;margin-block-start:.8rem}
+.sizing-illustrations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;max-width:580px;margin-block:1.2rem .5rem}
+.sizing-drawing{margin:0;min-width:0}
+.sizing-drawing figcaption{font-weight:600;min-height:3.4em;max-width:26ch;color:var(--pk-ink)}
+.sizing-drawing svg{display:block;width:100%;height:auto;direction:ltr;color:var(--pk-muted)}
+.sizing-panel{fill:var(--pk-bg)}
+.catalog-sizing-note .sizing-custom{max-width:580px}
 .catalog-sizing-note strong{font-weight:700;color:var(--pk-ink)}
 
 /* Where tiles (home) */

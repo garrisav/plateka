@@ -60,12 +60,38 @@ export function CatalogSizingNote() {
   const tr = useTr();
   return <div className="mock-note catalog-sizing-note">
     <p>* <strong>{tr("Цена указана за одну декоративную накладку.")}</strong> {tr("Штатная рамка, клавиша и механизм остаются на месте.")}</p>
-    <div className="sizing-details">
-      <p><strong>{tr("Стандартные израильские розетки и выключатели:")}</strong> <strong>{tr("ширина -- мм, высота -- мм, длина -- мм.")}</strong></p>
-      <p><strong>{tr("Широкие панели:")}</strong> <strong>{tr("ширина -- мм, высота -- мм, длина -- мм.")}</strong></p>
-      <p><strong>{tr("Другие размеры?")}</strong> {tr("Мы можем подготовить накладку и для вашей панели.")}</p>
+    <div className="sizing-illustrations">
+      <SizingDrawing wide={false} />
+      <SizingDrawing wide />
     </div>
+    <p className="sizing-custom"><strong>{tr("Другие размеры?")}</strong> {tr("Мы можем подготовить накладку и для вашей панели.")}</p>
   </div>;
+}
+
+function SizingDrawing({ wide }: { wide: boolean }) {
+  const tr = useTr();
+  const left = wide ? 38 : 65;
+  const width = wide ? 154 : 100;
+  const title = tr(wide ? "Широкие панели:" : "Стандартные израильские розетки и выключатели:");
+  return <figure className="sizing-drawing">
+    <figcaption>{title}</figcaption>
+    <svg viewBox="0 0 280 185" role="img" aria-label={`${title} ${tr("ширина -- мм, высота -- мм, длина -- мм.")}`}>
+      <g fill="none" stroke="currentColor" strokeWidth="1.4">
+        <rect x={left} y="38" width={width} height="96" rx="6" className="sizing-panel" />
+        <rect x={left + 12} y="50" width={width - 24} height="72" rx="3" />
+        {wide && <path d="M115 50v72" />}
+        <path d={`M${left} 26v-10m${left + width} 10v-10M${left} 21h${width}m-${width - 4} -3l-4 3 4 3m${width - 8} -6l4 3 -4 3`} />
+        <path d={`M${left - 12} 38h-10m10 96h-10m5 -96v96m-3 -92l3 -4 3 4m-6 88l3 4 3 -4`} />
+        <rect x="218" y="38" width="12" height="96" rx="2" className="sizing-panel" />
+        <path d="M218 146v10m12 -10v10m-12 -5h12m-8 -3l-4 3 4 3m4 -6l4 3 -4 3" />
+      </g>
+      <g fill="currentColor" fontSize="11" textAnchor="middle">
+        <text x={left + width / 2} y="11">{tr("Ширина -- мм")}</text>
+        <text transform={`translate(${left - 30} 86) rotate(-90)`}>{tr("Высота -- мм")}</text>
+        <text x="214" y="174">{tr("Длина -- мм")}</text>
+      </g>
+    </svg>
+  </figure>;
 }
 
 export function ProductCard({ c, minimal = false, nativeName }: { c: Card; minimal?: boolean; nativeName?: NativeName | undefined }) {
