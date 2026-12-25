@@ -1,5 +1,10 @@
 # Plateka visual refresh
 
+## Price notes and office image
+
+- [x] Remove price asterisks everywhere and series numbering in all languages.
+- [x] Replace the duplicate office interior with a different room and verify zoom, layouts and translations.
+
 ## Placement and visualization refinement
 
 - [x] Replace country placement pills with translated prose.

@@ -2,6 +2,7 @@
 // Visible text must not contain hyphens or dashes.
 type P = { en: string; he: string };
 export const PHRASES: Record<string, P> = {
+  "Выключатель «Диалог» у ресепшена": { en: "Dialogue switch at reception", he: "מתג דיאלוג ליד הקבלה" },
   "В ресторане, винном баре или дома за большим столом. Лоза и резьба продолжают тепло дерева, керамики и грузинского застолья.": {"en": "In a restaurant, wine bar or around a large table at home. Vines and carved relief echo the warmth of wood, ceramics and a Georgian feast.", "he": "במסעדה, בבר יין או סביב שולחן גדול בבית. גפנים ותבליטים ממשיכים את החום של העץ, הקרמיקה והסעודה הגאורגית."},
   "В тратории, кофейне или на домашней кухне. Олива, вино и лавр перекликаются с керамикой, тёплой штукатуркой и привычкой собираться за столом.": {"en": "In a trattoria, café or home kitchen. Olive, wine and laurel echo ceramics, warm plaster and the pleasure of gathering around a table.", "he": "בטרטוריה, בבית קפה או במטבח הביתי. זית, יין ודפנה מתחברים לקרמיקה, לטיח החם ולהנאה שבמפגש סביב השולחן."},
   "В чайной, ресторане или спокойной гостиной. Бамбук и меандр связывают белую накладку с тёмным деревом, фарфором и мягким светом.": {"en": "In a tea room, restaurant or restful living room. Bamboo and meander connect the white cover with dark wood, porcelain and soft light.", "he": "בחדר תה, במסעדה או בסלון רגוע. במבוק ומיאנדר מחברים את הכיסוי הלבן לעץ כהה, לפורצלן ולאור רך."},
@@ -44,7 +45,7 @@ export const PHRASES: Record<string, P> = {
   // Layout
   "Dress your plate · декор для розеток и выключателей": { en: "Dress your plate · decor for outlets and switches", he: "Dress your plate · עיטור לשקעים ולמתגים" },
   "Мы не делаем розетки и выключатели и не вмешиваемся в электрику. На сайте представлены визуализации дизайна, а не фото готового изделия.": { en: "We do not make outlets or switches and never touch the wiring. The site shows design visualizations, not photos of finished products.", he: "איננו מייצרים שקעים ומתגים ואיננו נוגעים בחשמל. באתר מוצגות הדמיות של העיצוב, ולא צילומים של מוצר מוגמר." },
-  "* Цена указана за одну декоративную накладку. Накладка клеится поверх квадратной панели. Штатная рамка, клавиша и механизм остаются на месте. Перед заказом пришлите фото вашей панели, чтобы мы подтвердили размер и посадку.": { en: "* The price is for one decorative cover. The cover sticks on top of a square panel. The original frame, rocker and mechanism stay in place. Before ordering, send a photo of your panel so we can confirm the size and fit.", he: "* המחיר הוא לכיסוי דקורטיבי אחד. הכיסוי מודבק מעל פנל מרובע. המסגרת המקורית, הלחצן והמנגנון נשארים במקומם. לפני ההזמנה שלחו לנו תמונה של הפנל, כדי שנאשר את המידה וההתאמה." },
+  "Цена указана за одну декоративную накладку. Накладка клеится поверх квадратной панели. Штатная рамка, клавиша и механизм остаются на месте. Перед заказом пришлите фото вашей панели, чтобы мы подтвердили размер и посадку.": { en: "The price is for one decorative cover. The cover sticks on top of a square panel. The original frame, rocker and mechanism stay in place. Before ordering, send a photo of your panel so we can confirm the size and fit.", he: "המחיר הוא לכיסוי דקורטיבי אחד. הכיסוי מודבק מעל פנל מרובע. המסגרת המקורית, הלחצן והמנגנון נשארים במקומם. לפני ההזמנה שלחו לנו תמונה של הפנל, כדי שנאשר את המידה וההתאמה." },
   " Для индивидуального дизайна итоговая цена зависит от количества накладок и сложности знака.": { en: " For a custom design, the final price depends on the number of covers and the complexity of the logo.", he: " בעיצוב אישי המחיר הסופי תלוי בכמות הכיסויים ובמורכבות הלוגו." },
   "белая накладка на квадратной панели": { en: "white cover on a square panel", he: "כיסוי לבן על פנל מרובע" },
   "Скоро": { en: "Soon", he: "בקרוב" },
@@ -68,11 +69,11 @@ export const PHRASES: Record<string, P> = {
   "Итальянская тратория": { en: "Italian Trattoria", he: "טרטוריה איטלקית" },
   "Китайский зал": { en: "Chinese Hall", he: "אולם סיני" },
   "Японская стойка": { en: "Japanese Counter", he: "דלפק יפני" },
-  "Серия 01 · Грузия": { en: "Series 01 · Georgia", he: "סדרה 01 · גאורגיה" },
-  "Серия 02 · Италия": { en: "Series 02 · Italy", he: "סדרה 02 · איטליה" },
-  "Серия 03 · Китай": { en: "Series 03 · China", he: "סדרה 03 · סין" },
-  "Серия 04 · Япония": { en: "Series 04 · Japan", he: "סדרה 04 · יפן" },
-  "Серия 05 · Офисы": { en: "Series 05 · Offices", he: "סדרה 05 · משרדים" },
+  "Серия · Грузия": { en: "Series · Georgia", he: "סדרה · גאורגיה" },
+  "Серия · Италия": { en: "Series · Italy", he: "סדרה · איטליה" },
+  "Серия · Китай": { en: "Series · China", he: "סדרה · סין" },
+  "Серия · Япония": { en: "Series · Japan", he: "סדרה · יפן" },
+  "Серия · Офисы": { en: "Series · Offices", he: "סדרה · משרדים" },
   "Розетка в рамке «Лоза» рядом с картиной застолья в духе Пиросмани": { en: "Outlet in the Vine frame next to a feast painting in the style of Pirosmani", he: "שקע במסגרת גפן ליד ציור משתה בסגנון פירוסמני" },
   "Выключатель «Аканф» на розовой стене тратории рядом с натюрмортом": { en: "Acanthus switch on a pink trattoria wall next to a still life", he: "מתג אקנתוס על קיר ורוד בטרטוריה ליד טבע דומם" },
   "Розетка «Облака» на нефритовой стене чайной с пейзажем и фарфором": { en: "Clouds outlet on a jade tea room wall with a landscape and porcelain", he: "שקע עננים על קיר ירקן בחדר תה עם נוף וחרסינה" },

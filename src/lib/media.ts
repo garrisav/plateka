@@ -1,3 +1,4 @@
+import officeReception from "@/assets/offices-dialogue-reception.png.asset.json";
 import officeGear from "@/assets/offices-gearlab-identity.png.asset.json";
 import officeOrbit from "@/assets/offices-slacky-identity.png.asset.json";
 import officeWave from "@/assets/offices-splaty-identity.png.asset.json";
@@ -60,6 +61,7 @@ import georgiaBreadOvenSwitch from "@/assets/georgia-bread-oven-switch-product.p
 import georgiaBraidProduct from "@/assets/georgia-braid-product.jpg";
 
 const images: Record<string, string> = {
+  "offices-dialogue-reception": officeReception.url,
   "offices-gear-switch": officeGear.url,
   "offices-orbit-switch": officeOrbit.url,
   "offices-wave-outlet": officeWave.url,
