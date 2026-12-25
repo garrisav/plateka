@@ -63,8 +63,8 @@ export function CatalogSizingNote() {
     <div className="sizing-illustrations">
       <SizingDrawing wide={false} />
       <SizingDrawing wide />
+      <p className="sizing-custom"><strong>{tr("Другие размеры?")}</strong> <span>{tr("Мы можем подготовить накладку и для вашей панели.")}</span></p>
     </div>
-    <p className="sizing-custom"><strong>{tr("Другие размеры?")}</strong> {tr("Мы можем подготовить накладку и для вашей панели.")}</p>
   </div>;
 }
 
