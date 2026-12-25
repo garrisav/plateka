@@ -1,3 +1,8 @@
+import officeGear from "@/assets/offices-gearlab-identity.png.asset.json";
+import officeOrbit from "@/assets/offices-slacky-identity.png.asset.json";
+import officeWave from "@/assets/offices-splaty-identity.png.asset.json";
+import officeMeeting from "@/assets/offices-meeting-room-identity.png.asset.json";
+import officeLounge from "@/assets/offices-lounge-room-identity.png.asset.json";
 import italyBuffet from "@/assets/italy-buffet-interior.jpg";
 import italyEntry from "@/assets/italy-entry-interior.jpg";
 import chinaTea from "@/assets/china-tea-interior.jpg";
@@ -55,6 +60,11 @@ import georgiaBreadOvenSwitch from "@/assets/georgia-bread-oven-switch-product.p
 import georgiaBraidProduct from "@/assets/georgia-braid-product.jpg";
 
 const images: Record<string, string> = {
+  "offices-gear-switch": officeGear.url,
+  "offices-orbit-switch": officeOrbit.url,
+  "offices-wave-outlet": officeWave.url,
+  "offices-meeting-room": officeMeeting.url,
+  "offices-lounge-room": officeLounge.url,
   "italy-olive-low-room": italyOliveLow.url,
   "georgia-vine-low-room": georgiaVineLow.url,
   "china-bamboo-low-room": chinaBambooLow.url,

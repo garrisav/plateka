@@ -142,6 +142,8 @@ html:not([dir=rtl]) .sizing-drawing figcaption{direction:ltr}
 .catalog-sizing-note strong{font-weight:700;color:var(--pk-ink)}
 
 /* Where tiles (home) */
+.office-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:720px){.office-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .tiles{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem}
 .tile{position:relative;grid-column:span 2;border-radius:var(--pk-r);overflow:hidden;text-decoration:none;color:#fff;min-height:260px;display:flex;align-items:flex-end;padding:1.2rem;background:var(--pk-dark)}
 .tile.wide{grid-column:span 3;min-height:340px}

@@ -2,6 +2,20 @@
 // Visible text must not contain hyphens or dashes.
 type P = { en: string; he: string };
 export const PHRASES: Record<string, P> = {
+  "Создадим накладки для розеток и выключателей по вашей айдентике. Название, фирменный символ или история команды станут частью интерьера и подчеркнут культуру компании.": {"en": "We can create outlet and switch covers around your company identity. Your name, a brand symbol or your team’s story can become part of the interior and express your company culture.", "he": "נוכל ליצור כיסויים לשקעים ולמתגים לפי הזהות שלכם. שם החברה, סמל המותג או סיפור הצוות יהפכו לחלק מהחלל ויבטאו את תרבות החברה."},
+  "SPLATY, GEARLAB и slacky: вымышленные примеры, а не проекты для реальных компаний.": {"en": "SPLATY, GEARLAB and slacky are fictional examples, not projects for real companies.", "he": "SPLATY, GEARLAB ו־slacky הם דוגמאות בדיוניות, לא פרויקטים לחברות אמיתיות."},
+  "Выключатель GEARLAB в переговорной": {"en": "GEARLAB switch in the meeting room", "he": "מתג GEARLAB בחדר הישיבות"},
+  "Розетка SPLATY в зоне отдыха": {"en": "SPLATY outlet in the lounge", "he": "שקע SPLATY באזור המנוחה"},
+  "Музыка, технологии, общение. Эти примеры показывают, как характер компании можно передать через рельеф. Для вашей команды мы разработаем собственный дизайн с вашими символами и смыслами.": {"en": "Music, technology, conversation. These examples show how relief can express a company’s character. We can develop a design for your team using your own symbols and stories.", "he": "מוזיקה, טכנולוגיה, תקשורת. הדוגמאות מראות איך תבליט יכול לבטא את אופי החברה. עבור הצוות שלכם נפתח עיצוב עם הסמלים והסיפורים שלכם."},
+
+  "Декоративные накладки для розеток и выключателей в офисе": { en: "Decorative covers for office outlets and switches", he: "כיסויים דקורטיביים לשקעים ולמתגים במשרד" },
+  "Офис с характером": { en: "An office with character", he: "משרד עם אופי" },
+  "Детали, которые объединяют пространство и команду. Белый рельеф на привычных розетках и выключателях.": { en: "Details that bring a space and a team together. White relief on everyday outlets and switches.", he: "פרטים שמחברים בין החלל לצוות. תבליט לבן על השקעים והמתגים המוכרים." },
+  "Серия «Офисы»": { en: "The Offices series", he: "סדרת המשרדים" },
+  "Выключатель «Шестерня» в переговорной": { en: "Gear switch in the meeting room", he: "מתג גלגל שיניים בחדר הישיבות" },
+  "Розетка «Волна» в зоне отдыха": { en: "Wave outlet in the lounge", he: "שקע גל באזור המנוחה" },
+  "В переговорной, у входа и там, где команда делает паузу. Орнамент может продолжить характер офиса или стать частью вашей айдентики.": { en: "In meeting rooms, by the entrance and wherever the team takes a break. An ornament can reflect the office’s character or become part of your visual identity.", he: "בחדר הישיבות, ליד הכניסה ובמקום שבו הצוות עוצר לנוח. העיטור יכול להמשיך את אופי המשרד או להפוך לחלק מהזהות החזותית שלכם." },
+  "Шестерня для инженерной команды, орбиты для исследователей, волна для спокойной зоны отдыха. Эти три дизайна показывают направление, а не ограничивают вашу идею.": { en: "Gears for an engineering team, orbits for researchers, waves for a quiet lounge. These three designs suggest a direction without limiting your idea.", he: "גלגל שיניים לצוות הנדסה, מסלולים לחוקרים וגל לאזור מנוחה שקט. שלושת העיצובים מציעים כיוון, בלי להגביל את הרעיון שלכם." },
   "Размеры накладок": { en: "Cover dimensions", he: "מידות הכיסויים" },
   "Ширина -- мм": { en: "Width -- mm", he: "רוחב -- מ״מ" },
   "Высота -- мм": { en: "Height -- mm", he: "גובה -- מ״מ" },

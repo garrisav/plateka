@@ -1,5 +1,13 @@
 # Plateka visual refresh
 
+## Offices redesign
+
+- [x] Explain custom identity covers and how they express company culture in all three languages.
+
+- [x] Restore company-inspired fictional identities and related relief symbols instead of generic office ornaments, preserving fitted cover construction.
+- [x] Replace office examples with three fitted cover designs and rebuild the page using the country layouts.
+- [x] Add realistically scaled office interiors, shared installation and sizing guidance; verify languages, phone layout and zoom, then commit.
+
 ## China sizing disclaimer trial
 
 - [x] Extend the illustrated sizing guide and custom size bubble to every catalog page; add a section-matched guide below homepage instructions and verify all languages and phone layouts.
