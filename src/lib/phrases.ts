@@ -2,6 +2,7 @@
 // Visible text must not contain hyphens or dashes.
 type P = { en: string; he: string };
 export const PHRASES: Record<string, P> = {
+  "Карпы кои, Гинко, Фудзи": { en: "Koi carp, Ginkgo, Mount Fuji", he: "דגי קוי, גינקו, הר פוג׳י" },
   "Когда в комнате уже есть тепло и вкус, хочется, чтобы даже выключатель был к месту.": {"en": "When a room already has warmth and character, even the light switch should feel at home.", "he": "כשבחדר כבר יש חום וטעם, גם מתג האור צריך להרגיש שייך."},
   "Между фарфором, деревом и мягким светом найдётся место и для маленькой продуманной детали.": {"en": "Among porcelain, wood and soft light, there is room for one more thoughtfully chosen detail.", "he": "בין פורצלן, עץ ואור רך, יש מקום גם לפרט קטן שנבחר במחשבה."},
   "Спокойствие комнаты складывается из мелочей. Пусть розетки и выключатели тоже его поддерживают.": {"en": "A room’s calm comes from its smallest details. Let the outlets and switches be part of it too.", "he": "השקט בחדר נוצר מהפרטים הקטנים. גם השקעים והמתגים יכולים להיות חלק ממנו."},

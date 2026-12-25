@@ -19,7 +19,7 @@ function Home() {
     { to: "/china", k: "nav.china", ru: "Китай", img: "china-meander-low-room", sub: SERIES.china.cards.map((c) => tr(c.name)).join(", "), wide: true },
     { to: "/georgia", k: "nav.georgia", ru: "Грузия", img: "georgia-carving-current-interior", sub: SERIES.georgia.cards.map((c) => tr(c.name)).join(", "), wide: true },
     { to: "/italy", k: "nav.italy", ru: "Италия", img: "italy-laurel-v2-room", sub: SERIES.italy.cards.map((c) => tr(c.name)).join(", ") },
-    { to: "/japan", k: "nav.japan", ru: "Япония", img: "japan-koi-smaller-closer-room", sub: SERIES.japan.cards.map((c) => tr(c.name)).join(", ") },
+    { to: "/japan", k: "nav.japan", ru: "Япония", img: "japan-koi-smaller-closer-room", sub: "Карпы кои, Гинко, Фудзи" },
     { to: "/offices", k: "nav.offices", ru: "Офисы", img: "offices-meeting-room", sub: "Под айдентику команды" },
   ] as const;
   return (
