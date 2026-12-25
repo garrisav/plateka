@@ -56,10 +56,10 @@ export function CatalogNote({ customOrder = false, text }: { customOrder?: boole
   );
 }
 
-export function CatalogSizingNote() {
+export function CatalogSizingNote({ home = false, customOrder = false }: { home?: boolean; customOrder?: boolean }) {
   const tr = useTr();
-  return <div className="mock-note catalog-sizing-note">
-    <p>* <strong>{tr("Цена указана за одну декоративную накладку.")}</strong> {tr("Штатная рамка, клавиша и механизм остаются на месте.")}</p>
+  return <div className={`mock-note catalog-sizing-note${home ? " sizing-home" : ""}`}>
+    {!home && <p>* <strong>{tr("Цена указана за одну декоративную накладку.")}</strong> {tr("Штатная рамка, клавиша и механизм остаются на месте.")}{customOrder && tr(" Для индивидуального дизайна итоговая цена зависит от количества накладок и сложности знака.")}</p>}
     <div className="sizing-illustrations">
       <SizingDrawing wide={false} />
       <SizingDrawing wide />

@@ -2,6 +2,7 @@
 
 ## China sizing disclaimer trial
 
+- [x] Extend the illustrated sizing guide and custom size bubble to every catalog page; add a section-matched guide below homepage instructions and verify all languages and phone layouts.
 - [x] Correct the wide-panel diagram to one centered outlet matching the supplied reference, then verify and commit.
 - [x] Replace the rejected text layout with a compact illustrated sizing guide and check desktop, mobile and translations.
 - [x] Separate price from three sizing lines and emphasize key details, then verify in three languages and on mobile.

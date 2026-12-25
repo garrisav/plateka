@@ -6,7 +6,7 @@ import installSteps from "@/assets/installation-steps.png.asset.json";
 import { ProductNativeName, type NativeName } from "./NativeName";
 import { ImageZoom } from "./ImageZoom";
 
-export function SeriesPage({ s, minimal = false, imageOverrides, greeting, nativeNames, hideInteriorCaptions = false, imageZoom = false, catalogNote, sizingNote = false }: { s: Series; minimal?: boolean; imageOverrides?: Record<string, string>; greeting?: NativeName; nativeNames?: Record<string, NativeName>; hideInteriorCaptions?: boolean; imageZoom?: boolean; catalogNote?: string; sizingNote?: boolean }) {
+export function SeriesPage({ s, minimal = false, imageOverrides, greeting, nativeNames, hideInteriorCaptions = false, imageZoom = false, catalogNote, sizingNote = true }: { s: Series; minimal?: boolean; imageOverrides?: Record<string, string>; greeting?: NativeName; nativeNames?: Record<string, NativeName>; hideInteriorCaptions?: boolean; imageZoom?: boolean; catalogNote?: string; sizingNote?: boolean }) {
   const lang = useLang();
   const tr = useTr();
   const title = tr(s.title);

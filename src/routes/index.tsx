@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { CatalogNote, Layout } from "@/components/Site";
+import { CatalogNote, CatalogSizingNote, Layout } from "@/components/Site";
 import { langSearch, useLang, useT, useTr } from "@/lib/i18n";
 import { pageHead, SERIES } from "@/lib/catalog";
 import { imageSrc } from "@/lib/media";
@@ -57,6 +57,7 @@ function Home() {
         <ol className="steps">
           {["Снимите защитную плёнку с клейких полосок на обратной стороне накладки.", "Наденьте накладку на штатную рамку так, чтобы она полностью её закрыла.", "Прижмите по краям на несколько секунд. Розетка или клавиша остаются открытыми и работают как прежде."].map((x) => <li className="step" key={x}><p>{tr(x)}</p></li>)}
         </ol>
+        <CatalogSizingNote home />
       </div></section>
     </Layout>
   );

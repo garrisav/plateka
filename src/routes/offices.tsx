@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { CatalogNote, Layout, ProductCard } from "@/components/Site";
+import { CatalogSizingNote, Layout, ProductCard } from "@/components/Site";
 import { useTr } from "@/lib/i18n";
 import { OFFICE_CARDS, pageHead } from "@/lib/catalog";
 
@@ -22,7 +22,7 @@ function Offices() {
       <section className="band"><div className="wrap">
         <div className="sec-head"><h2>{tr("Примеры")}</h2><p>{tr("Названия на рамках условные, для примера.")}</p></div>
         <div className="grid">{OFFICE_CARDS.map((c) => <ProductCard key={c.sku} c={c} />)}</div>
-        <CatalogNote customOrder />
+        <CatalogSizingNote customOrder />
       </div></section>
     </Layout>
   );
