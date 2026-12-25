@@ -1,4 +1,7 @@
 import chinaHomeBambooSwitch from "@/assets/china-home-bamboo-switch.png.asset.json";
+import georgiaHomeWindow from "@/assets/georgia-home-window.jpg.asset.json";
+import officesHomePoster from "@/assets/offices-home-poster.jpg.asset.json";
+import chinaHomeOpenWall from "@/assets/china-home-open-wall.jpg.asset.json";
 import georgiaGallery from "@/assets/georgia-distinct-gallery.jpg.asset.json";
 import italyGallery from "@/assets/italy-laurel-gallery-left.jpg.asset.json";
 import chinaGallery from "@/assets/china-distinct-gallery.jpg.asset.json";
@@ -66,6 +69,9 @@ import georgiaBreadOvenSwitch from "@/assets/georgia-bread-oven-switch-product.p
 import georgiaBraidProduct from "@/assets/georgia-braid-product.jpg";
 
 const images: Record<string, string> = {
+  "georgia-home-window": georgiaHomeWindow.url,
+  "offices-home-poster": officesHomePoster.url,
+  "china-home-open-wall": chinaHomeOpenWall.url,
   "china-home-bamboo-switch": chinaHomeBambooSwitch.url,
   "georgia-distinct-gallery": georgiaGallery.url,
   "italy-distinct-gallery": italyGallery.url,

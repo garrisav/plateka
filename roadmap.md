@@ -1,5 +1,8 @@
 # Homepage refinement
 
+- [x] Replace Georgia, Offices and China tile wall art with a curtained window, graphic poster and open wall.
+- [x] Verify homepage tiles on desktop and phone in three languages and save in Git.
+
 - [x] Update seasonal label, current Offices tile and shared translated wording.
 - [x] Check homepage in three languages on desktop and phone and save in Git.
 
