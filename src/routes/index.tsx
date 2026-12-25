@@ -57,6 +57,9 @@ function Home() {
         <ol className="steps">
           {["Снимите защитную плёнку с клейких полосок на обратной стороне накладки.", "Наденьте накладку на штатную рамку так, чтобы она полностью её закрыла.", "Прижмите по краям на несколько секунд. Розетка или клавиша остаются открытыми и работают как прежде."].map((x) => <li className="step" key={x}><p>{tr(x)}</p></li>)}
         </ol>
+      </div></section>
+      <section className="band"><div className="wrap">
+        <div className="sec-head"><h2>{tr("Размеры накладок")}</h2></div>
         <CatalogSizingNote home />
       </div></section>
     </Layout>

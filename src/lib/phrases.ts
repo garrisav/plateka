@@ -2,6 +2,7 @@
 // Visible text must not contain hyphens or dashes.
 type P = { en: string; he: string };
 export const PHRASES: Record<string, P> = {
+  "Размеры накладок": { en: "Cover dimensions", he: "מידות הכיסויים" },
   "Ширина -- мм": { en: "Width -- mm", he: "רוחב -- מ״מ" },
   "Высота -- мм": { en: "Height -- mm", he: "גובה -- מ״מ" },
   "Длина -- мм": { en: "Length -- mm", he: "אורך -- מ״מ" },
