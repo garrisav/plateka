@@ -13,6 +13,7 @@ export const Route = createFileRoute("/georgia")({
     "GE-04": { lang: "ka", text: "ქართული ჩუქურთმა", translation: "Грузинская резьба" },
   }} interiorImageOverrides={{
     "ge-int-switch.jpg": "georgia-distinct-gallery",
+    "ge-int-plug.jpg": "georgia-page-window",
   }} imageOverrides={{
     "ge-int-plug.jpg": "georgia-vine-low-room",
     "ge-int-switch.jpg": "georgia-carving-current-interior",

@@ -2,6 +2,12 @@ import chinaHomeBambooSwitch from "@/assets/china-home-bamboo-switch.png.asset.j
 import georgiaHomeWindow from "@/assets/georgia-home-window.jpg.asset.json";
 import officesHomePoster from "@/assets/offices-home-poster.jpg.asset.json";
 import chinaHomeOpenWall from "@/assets/china-home-open-wall.jpg.asset.json";
+import chinaPageWall from "@/assets/china-page-wall.jpg.asset.json";
+import georgiaPageWall from "@/assets/georgia-page-wall.jpg.asset.json";
+import italyPageWall from "@/assets/italy-page-wall.jpg.asset.json";
+import japanPageWall from "@/assets/japan-page-wall.jpg.asset.json";
+import officeTopPageWall from "@/assets/office-top-page-wall.jpg.asset.json";
+import officeSecondPageWall from "@/assets/office-second-page-wall.jpg.asset.json";
 import georgiaGallery from "@/assets/georgia-distinct-gallery.jpg.asset.json";
 import italyGallery from "@/assets/italy-laurel-gallery-left.jpg.asset.json";
 import chinaGallery from "@/assets/china-distinct-gallery.jpg.asset.json";
@@ -69,6 +75,12 @@ import georgiaBreadOvenSwitch from "@/assets/georgia-bread-oven-switch-product.p
 import georgiaBraidProduct from "@/assets/georgia-braid-product.jpg";
 
 const images: Record<string, string> = {
+  "china-page-wall": chinaPageWall.url,
+  "georgia-page-window": georgiaPageWall.url,
+  "italy-page-wall": italyPageWall.url,
+  "japan-page-wall": japanPageWall.url,
+  "offices-page-top-wall": officeTopPageWall.url,
+  "offices-page-lounge-wall": officeSecondPageWall.url,
   "georgia-home-window": georgiaHomeWindow.url,
   "offices-home-poster": officesHomePoster.url,
   "china-home-open-wall": chinaHomeOpenWall.url,

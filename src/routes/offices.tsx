@@ -21,7 +21,7 @@ function Offices() {
           <h1>{tr("Офис с характером")}<sup>*</sup></h1>
           <p className="lead">{tr("Создадим накладки для розеток и выключателей по вашей айдентике. Название, фирменный символ или история команды станут частью интерьера и подчеркнут культуру компании.")}</p>
         </div>
-        <div className="hero-media"><img src={imageSrc("offices-meeting-room")} alt={tr("Выключатель «Схема» в переговорной")} fetchPriority="high" width={1152} height={1440} /></div>
+        <div className="hero-media"><img src={imageSrc("offices-page-top-wall")} alt={tr("Выключатель «Схема» в переговорной")} fetchPriority="high" width={1152} height={1440} /></div>
       </div>
       <section className="band"><div className="wrap">
         <div className="sec-head"><h2>{tr("Серия «Офисы»")}<sup>*</sup></h2></div>
@@ -31,7 +31,7 @@ function Offices() {
       <section><div className="wrap">
         <div className="sec-head"><h2>{tr("В интерьере")}</h2></div>
         <div className="interiors">
-          {[{ img: "offices-dialogue-reception", alt: "Выключатель «Диалог» у ресепшена", x: 68.4, y: 38.3 }, { img: "offices-lounge-room", alt: "Розетка «Волна» в зоне отдыха", x: 69.4, y: 65.8 }].map((room) => <figure className="int" key={room.img}><div className="frame">
+          {[{ img: "offices-dialogue-reception", alt: "Выключатель «Диалог» у ресепшена", x: 68.4, y: 38.3 }, { img: "offices-page-lounge-wall", alt: "Розетка «Волна» в зоне отдыха", x: 69.4, y: 65.8 }].map((room) => <figure className="int" key={room.img}><div className="frame">
             <img src={imageSrc(room.img)} alt={tr(room.alt)} loading="lazy" width={1152} height={1440} />
             <ImageZoom src={imageSrc(room.img)} alt={tr(room.alt)} x={room.x} y={room.y} />
           </div></figure>)}

@@ -13,6 +13,7 @@ export const Route = createFileRoute("/italy")({
     "IT-04": { lang: "it", text: "Aglio", translation: "Чеснок" },
   }} interiorImageOverrides={{
     "italy-entry-interior.jpg": "italy-distinct-gallery",
+    "italy-buffet-interior.jpg": "italy-page-wall",
   }} imageOverrides={{
     "italy-buffet-interior.jpg": "italy-olive-low-room",
     "italy-entry-interior.jpg": "italy-laurel-v2-room",

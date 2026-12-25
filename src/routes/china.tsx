@@ -11,7 +11,7 @@ export const Route = createFileRoute("/china")({
     "CN-02": { lang: "zh-Latn", text: "Huíwén", translation: "Меандр" },
     "CN-04": { lang: "zh-Latn", text: "Zhú", translation: "Бамбук" },
   }} interiorImageOverrides={{
-    "china-tea-interior.jpg": "china-distinct-gallery",
+    "china-tea-interior.jpg": "china-page-wall",
   }} imageOverrides={{
     "china-tea-interior.jpg": "china-bamboo-low-room",
     "china-entry-interior.jpg": "china-meander-low-room",
