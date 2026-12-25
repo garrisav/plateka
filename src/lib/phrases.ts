@@ -2,6 +2,7 @@
 // Visible text must not contain hyphens or dashes.
 type P = { en: string; he: string };
 export const PHRASES: Record<string, P> = {
+  "* Цена указана за одну декоративную накладку. Штатная рамка, клавиша и механизм остаются на месте. Мы делаем накладки для стандартных израильских розеток и выключателей: ширина -- мм, высота -- мм, длина -- мм. Для широких панелей: ширина -- мм, высота -- мм, длина -- мм. Если размеры вашей панели отличаются, мы можем подготовить накладку и для неё.": { en: "* The price is for one decorative cover. The original frame, rocker and mechanism stay in place. We make covers for standard Israeli outlets and switches: width -- mm, height -- mm, length -- mm. For wide panels: width -- mm, height -- mm, length -- mm. If your panel has different dimensions, we can prepare a cover for it too.", he: "* המחיר הוא לכיסוי דקורטיבי אחד. המסגרת המקורית, הלחצן והמנגנון נשארים במקומם. אנו מכינים כיסויים לשקעים ולמתגים ישראליים סטנדרטיים: רוחב -- מ״מ, גובה -- מ״מ, אורך -- מ״מ. לפנלים רחבים: רוחב -- מ״מ, גובה -- מ״מ, אורך -- מ״מ. אם מידות הפנל שלכם שונות, נוכל להכין כיסוי גם עבורו." },
   "Увеличить изображение": { en: "View larger image", he: "הצגת תמונה מוגדלת" },
   "Увеличить": { en: "Zoom in", he: "הגדלה" },
   "Уменьшить": { en: "Zoom out", he: "הקטנה" },

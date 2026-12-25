@@ -1,5 +1,10 @@
 # Plateka visual refresh
 
+## China sizing disclaimer trial
+
+- [x] Replace China catalog photo request with standard and wide panel dimensions and custom sizing note in all three languages.
+- [x] Check China on desktop and mobile and confirm other pages remain unchanged, then commit.
+
 ## Single level zoom and homepage alignment
 
 - [x] Rewrite the homepage detail section in a natural voice in three languages and remove example pills.
