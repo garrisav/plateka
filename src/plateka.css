@@ -116,6 +116,10 @@ html[dir="rtl"] .spot{transform:translate(50%,-50%)}
 .int figcaption.native-caption{display:block}
 .mock-note{font-size:var(--text-xs);color:var(--pk-muted);margin-block-start:1.2rem}
 .catalog-note{max-width:100ch}
+.catalog-sizing-note{max-width:100%;line-height:1.7}
+.catalog-sizing-note p{margin:0}
+.catalog-sizing-note .sizing-details{display:grid;gap:.35rem;margin-block-start:.8rem}
+.catalog-sizing-note strong{font-weight:700;color:var(--pk-ink)}
 
 /* Where tiles (home) */
 .tiles{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem}

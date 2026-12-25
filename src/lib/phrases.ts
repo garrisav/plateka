@@ -2,6 +2,13 @@
 // Visible text must not contain hyphens or dashes.
 type P = { en: string; he: string };
 export const PHRASES: Record<string, P> = {
+  "Цена указана за одну декоративную накладку.": { en: "The price is for one decorative cover.", he: "המחיר הוא לכיסוי דקורטיבי אחד." },
+  "Штатная рамка, клавиша и механизм остаются на месте.": { en: "The original frame, rocker and mechanism stay in place.", he: "המסגרת המקורית, הלחצן והמנגנון נשארים במקומם." },
+  "Стандартные израильские розетки и выключатели:": { en: "Standard Israeli outlets and switches:", he: "שקעים ומתגים ישראליים סטנדרטיים:" },
+  "ширина -- мм, высота -- мм, длина -- мм.": { en: "width -- mm, height -- mm, length -- mm.", he: "רוחב -- מ״מ, גובה -- מ״מ, אורך -- מ״מ." },
+  "Широкие панели:": { en: "Wide panels:", he: "פנלים רחבים:" },
+  "Другие размеры?": { en: "Different dimensions?", he: "מידות אחרות?" },
+  "Мы можем подготовить накладку и для вашей панели.": { en: "We can prepare a cover for your panel too.", he: "נוכל להכין כיסוי גם לפנל שלכם." },
   "* Цена указана за одну декоративную накладку. Штатная рамка, клавиша и механизм остаются на месте. Мы делаем накладки для стандартных израильских розеток и выключателей: ширина -- мм, высота -- мм, длина -- мм. Для широких панелей: ширина -- мм, высота -- мм, длина -- мм. Если размеры вашей панели отличаются, мы можем подготовить накладку и для неё.": { en: "* The price is for one decorative cover. The original frame, rocker and mechanism stay in place. We make covers for standard Israeli outlets and switches: width -- mm, height -- mm, length -- mm. For wide panels: width -- mm, height -- mm, length -- mm. If your panel has different dimensions, we can prepare a cover for it too.", he: "* המחיר הוא לכיסוי דקורטיבי אחד. המסגרת המקורית, הלחצן והמנגנון נשארים במקומם. אנו מכינים כיסויים לשקעים ולמתגים ישראליים סטנדרטיים: רוחב -- מ״מ, גובה -- מ״מ, אורך -- מ״מ. לפנלים רחבים: רוחב -- מ״מ, גובה -- מ״מ, אורך -- מ״מ. אם מידות הפנל שלכם שונות, נוכל להכין כיסוי גם עבורו." },
   "Увеличить изображение": { en: "View larger image", he: "הצגת תמונה מוגדלת" },
   "Увеличить": { en: "Zoom in", he: "הגדלה" },

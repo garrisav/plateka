@@ -1,4 +1,4 @@
-import { CatalogNote, Layout, ProductCard } from "./Site";
+import { CatalogNote, CatalogSizingNote, Layout, ProductCard } from "./Site";
 import { displaySku, type Series } from "@/lib/catalog";
 import { imageSrc } from "@/lib/media";
 import { useLang, useTr } from "@/lib/i18n";
@@ -6,7 +6,7 @@ import installSteps from "@/assets/installation-steps.png.asset.json";
 import { ProductNativeName, type NativeName } from "./NativeName";
 import { ImageZoom } from "./ImageZoom";
 
-export function SeriesPage({ s, minimal = false, imageOverrides, greeting, nativeNames, hideInteriorCaptions = false, imageZoom = false, catalogNote }: { s: Series; minimal?: boolean; imageOverrides?: Record<string, string>; greeting?: NativeName; nativeNames?: Record<string, NativeName>; hideInteriorCaptions?: boolean; imageZoom?: boolean; catalogNote?: string }) {
+export function SeriesPage({ s, minimal = false, imageOverrides, greeting, nativeNames, hideInteriorCaptions = false, imageZoom = false, catalogNote, sizingNote = false }: { s: Series; minimal?: boolean; imageOverrides?: Record<string, string>; greeting?: NativeName; nativeNames?: Record<string, NativeName>; hideInteriorCaptions?: boolean; imageZoom?: boolean; catalogNote?: string; sizingNote?: boolean }) {
   const lang = useLang();
   const tr = useTr();
   const title = tr(s.title);
@@ -30,7 +30,7 @@ export function SeriesPage({ s, minimal = false, imageOverrides, greeting, nativ
       <section className="band" id="catalog"><div className="wrap">
         <div className="sec-head"><h2>{nativeNames ? seriesHeading : tr("Дизайны серии")}</h2></div>
         <div className="grid">{s.cards.map((c) => <ProductCard key={c.sku} c={c} minimal={minimal} nativeName={nativeNames?.[c.sku]} />)}</div>
-        <CatalogNote text={catalogNote} />
+        {sizingNote ? <CatalogSizingNote /> : <CatalogNote text={catalogNote} />}
       </div></section>
       <section><div className="wrap">
         <div className="sec-head"><h2>{tr(s.intTitle)}</h2></div>

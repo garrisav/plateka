@@ -56,6 +56,18 @@ export function CatalogNote({ customOrder = false, text }: { customOrder?: boole
   );
 }
 
+export function CatalogSizingNote() {
+  const tr = useTr();
+  return <div className="mock-note catalog-sizing-note">
+    <p>* <strong>{tr("Цена указана за одну декоративную накладку.")}</strong> {tr("Штатная рамка, клавиша и механизм остаются на месте.")}</p>
+    <div className="sizing-details">
+      <p><strong>{tr("Стандартные израильские розетки и выключатели:")}</strong> <strong>{tr("ширина -- мм, высота -- мм, длина -- мм.")}</strong></p>
+      <p><strong>{tr("Широкие панели:")}</strong> <strong>{tr("ширина -- мм, высота -- мм, длина -- мм.")}</strong></p>
+      <p><strong>{tr("Другие размеры?")}</strong> {tr("Мы можем подготовить накладку и для вашей панели.")}</p>
+    </div>
+  </div>;
+}
+
 export function ProductCard({ c, minimal = false, nativeName }: { c: Card; minimal?: boolean; nativeName?: NativeName | undefined }) {
   const lang = useLang();
   const t = useT();

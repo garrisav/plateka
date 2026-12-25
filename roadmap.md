@@ -2,6 +2,7 @@
 
 ## China sizing disclaimer trial
 
+- [x] Separate price from three sizing lines and emphasize key details, then verify in three languages and on mobile.
 - [x] Replace China catalog photo request with standard and wide panel dimensions and custom sizing note in all three languages.
 - [x] Check China on desktop and mobile and confirm other pages remain unchanged, then commit.
 
