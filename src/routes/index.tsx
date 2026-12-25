@@ -16,7 +16,7 @@ function Home() {
   const tr = useTr();
   const s = langSearch(lang);
   const tiles = [
-    { to: "/china", k: "nav.china", ru: "Китай", img: "china-meander-low-room", sub: SERIES.china.cards.map((c) => tr(c.name)).join(", "), wide: true },
+    { to: "/china", k: "nav.china", ru: "Китай", img: "china-home-bamboo-switch", sub: SERIES.china.cards.map((c) => tr(c.name)).join(", "), wide: true },
     { to: "/georgia", k: "nav.georgia", ru: "Грузия", img: "georgia-carving-current-interior", sub: SERIES.georgia.cards.filter((c) => c.sku !== "GE-03").map((c) => tr(c.name)).join(", "), wide: true },
     { to: "/italy", k: "nav.italy", ru: "Италия", img: "italy-laurel-v2-room", sub: SERIES.italy.cards.map((c) => tr(c.name)).join(", ") },
     { to: "/japan", k: "nav.japan", ru: "Япония", img: "japan-koi-smaller-closer-room", sub: "Карпы кои, Гинко, Фудзи" },
