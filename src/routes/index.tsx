@@ -30,7 +30,7 @@ function Home() {
            <h1>{tr("Декоративные накладки для розеток и выключателей")}</h1>
            <p className="lead">{tr("Клеятся поверх штатной панели. Без помощи электрика и без замены фурнитуры.")}</p>
         </div>
-        <div className="hero-media"><img src={imageSrc("georgia-modern-home")} alt={tr("Розетка «Лоза» у стола")} fetchPriority="high" width={1120} height={1408} style={{ objectPosition: "center 65%" }} /></div>
+        <div className="hero-media"><img src={imageSrc("china-modern-home")} alt={tr("Розетка «Меандр» у входа")} fetchPriority="high" width={1152} height={1440} style={{ objectPosition: "center 65%" }} /></div>
       </div>
       <section className="band"><div className="wrap">
         <div className="sec-head"><h2>{tr("Куда поставить")}</h2></div>
