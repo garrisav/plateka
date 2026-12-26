@@ -5,6 +5,8 @@ import officesHomePoster from "@/assets/offices-home-poster.jpg.asset.json";
 import chinaHomeOpenWall from "@/assets/china-home-open-wall.jpg.asset.json";
 import chinaPageWall from "@/assets/china-page-wall.jpg.asset.json";
 import georgiaPageWall from "@/assets/georgia-page-wall.jpg.asset.json";
+import georgiaShelfRoom from "@/assets/georgia-shelf-room.jpg.asset.json";
+import georgiaModernHome from "@/assets/georgia-modern-home-finished.jpg.asset.json";
 import italyPageWall from "@/assets/italy-page-wall.jpg.asset.json";
 import japanPageWall from "@/assets/japan-page-wall.jpg.asset.json";
 import officeTopPageWall from "@/assets/office-top-page-wall.jpg.asset.json";
@@ -79,6 +81,8 @@ const images: Record<string, string> = {
   "home-deer-painting-lower": homeDeerPaintingLower.url,
   "china-page-wall": chinaPageWall.url,
   "georgia-page-window": georgiaPageWall.url,
+  "georgia-shelf-room": georgiaShelfRoom.url,
+  "georgia-modern-home": georgiaModernHome.url,
   "italy-page-wall": italyPageWall.url,
   "japan-page-wall": japanPageWall.url,
   "offices-page-top-wall": officeTopPageWall.url,

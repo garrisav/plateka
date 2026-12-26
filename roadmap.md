@@ -16,3 +16,9 @@
 
 - [x] Move the Laurel switch slightly left in the shared homepage/top image and Italy gallery, preserving its scale and ornament.
 - [x] Update gallery zoom center, verify desktop and phone, and save in Git.
+
+## Greeting translations and Georgia refresh
+
+- [x] Keep every country greeting translation with its original text on desktop and mobile.
+- [x] Replace Georgia’s main painting with a shelf and second gallery with a modern Georgian home.
+- [x] Verify room images, translations and zoom on desktop and phone in all languages, then save in Git.

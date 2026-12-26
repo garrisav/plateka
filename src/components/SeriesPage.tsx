@@ -23,11 +23,11 @@ export function SeriesPage({ s, minimal = false, imageOverrides, interiorImageOv
           <h1>{tr(s.h1)}</h1>
           {greeting && <div className="series-greeting">
             <p className="greeting-text" lang={greeting.lang} dir="ltr">{greeting.text}<sup className="greeting-asterisk">*</sup></p>
+            <p className="greeting-translation">* {tr(greeting.translation)}</p>
           </div>}
         </div>
         <figure className={`hero-media${s.hero.square ? " square" : ""}`}>
           <img src={seriesImage(s.hero.img)} alt={tr(s.hero.alt)} width={s.hero.square ? 900 : 1120} height={s.hero.square ? 900 : 1400} style={heroImagePosition ? { objectPosition: heroImagePosition } : undefined} />
-          {greeting && <figcaption className="greeting-translation">* {tr(greeting.translation)}</figcaption>}
         </figure>
       </div>
       <section className="band" id="catalog"><div className="wrap">
