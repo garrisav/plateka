@@ -6,7 +6,7 @@ import chinaHomeOpenWall from "@/assets/china-home-open-wall.jpg.asset.json";
 import chinaPageWall from "@/assets/china-page-wall.jpg.asset.json";
 import georgiaPageWall from "@/assets/georgia-page-wall.jpg.asset.json";
 import georgiaShelfRoom from "@/assets/georgia-shelf-room.jpg.asset.json";
-import georgiaModernHome from "@/assets/georgia-modern-home-finished.jpg.asset.json";
+import georgiaModernHome from "@/assets/georgia-modern-outlet-corrected.jpg.asset.json";
 import italyPageWall from "@/assets/italy-page-wall.jpg.asset.json";
 import japanPageWall from "@/assets/japan-page-wall.jpg.asset.json";
 import officeTopPageWall from "@/assets/office-top-page-wall.jpg.asset.json";
